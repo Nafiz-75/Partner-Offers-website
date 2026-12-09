@@ -217,3 +217,9 @@
 @media (max-width: 1000px) { .hero-cats { grid-template-columns: repeat(3, 1fr); } .hero { padding-bottom: 230px; } }
 @media (max-width: 560px) { .hero-cats { grid-template-columns: repeat(2, 1fr); gap: 8px; } .hc-thumb { width: 38px; height: 38px; } .hc-name { font-size: .78rem; } .hero { padding-bottom: 290px; } }
 @media (max-width: 760px) { .hero-gl.is-live { opacity: .6; } }
+.ribbon-row { display: block; width: 100%; margin-bottom: 18px; padding-left: 0; will-change: auto; }
+.ribbon-row figure { margin: 0 18px 0 0; }
+.ribbon-row:hover figure .photo img { transition-duration: 1.2s; }
+.ribbon-row figure { transition: transform .6s var(--ease), border-color .4s; }
+.ribbon-row figure:hover { transform: scale(1.03); border-color: var(--accent); }
+@media (prefers-reduced-motion: reduce) { .marquee-track { animation: none; } .ribbon-row { overflow-x: auto; } }
