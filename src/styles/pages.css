@@ -46,7 +46,7 @@
 .deck-tilt { position: absolute; inset: 0; transform-style: preserve-3d; }
 .deck-bg { position: absolute; inset: -9% 0; z-index: -2; }
 .deck-bg .photo { height: 100%; }
-.deck-tilt::before { content: ''; position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg, rgba(8,22,19,.9) 0%, rgba(8,22,19,.62) 45%, rgba(8,22,19,.12) 100%), linear-gradient(0deg, rgba(8,22,19,.88) 0%, rgba(8,22,19,.35) 50%, rgba(8,22,19,.1) 100%); }
+/*DECKOV*/.deck-tilt::before { content: ''; position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg, rgba(8,22,19,.7) 0%, rgba(8,22,19,.22) 42%, rgba(8,22,19,0) 70%), linear-gradient(0deg, rgba(8,22,19,.78) 0%, rgba(8,22,19,0) 50%); }
 .deck-content { position: relative; height: 100%; padding: clamp(24px, 3.6vw, 56px); display: flex; flex-direction: column; justify-content: space-between; transform: translateZ(40px); }
 .deck-top { display: flex; justify-content: space-between; align-items: center; }
 .deck-n { font-size: .78rem; font-weight: 600; letter-spacing: .22em; color: var(--accent); }
@@ -223,3 +223,41 @@
 .ribbon-row figure { transition: transform .6s var(--ease), border-color .4s; }
 .ribbon-row figure:hover { transform: scale(1.03); border-color: var(--accent); }
 @media (prefers-reduced-motion: reduce) { .marquee-track { animation: none; } .ribbon-row { overflow-x: auto; } }
+
+.deck-title, .deck-blurb, .deck-script { text-shadow: 0 2px 24px rgba(0,0,0,.45); }
+.deck-count { background: rgba(8,22,19,.55); }
+
+/* orbit */
+.orbit { padding: clamp(90px, 15vh, 170px) 0 clamp(60px, 10vh, 110px); background: var(--bg); overflow: hidden; }
+.orbit-head { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 18px; }
+.orbit-sub { max-width: 46ch; color: var(--muted); }
+.orbit-gl { position: relative; height: clamp(440px, 66vh, 640px); margin-top: 0; cursor: grab; opacity: 0; transition: opacity 1.2s; touch-action: pan-y; user-select: none; }
+.orbit-gl.is-live { opacity: 1; }
+.orbit-gl canvas { display: block; width: 100%; height: 100%; }
+.orbit-gl::before { content: ''; position: absolute; left: 50%; top: 50%; width: 60vmin; height: 40vmin; transform: translate(-50%, -50%); background: radial-gradient(closest-side, rgba(244,180,0,.14), transparent); pointer-events: none; }
+.orbit-static { padding: 30px 0; } .orbit-chip { margin-right: 18px; }
+.orbit-stats { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; margin-top: clamp(10px, 3vh, 30px); }
+.orbit-stats .stat { flex-direction: row; align-items: center; gap: 14px; padding: 12px 26px 12px 12px; border-radius: 99px; background: var(--panel); border: 1px solid var(--line); }
+.orbit-stats .stat-icon { margin: 0; width: 52px; height: 52px; }
+.orbit-stats .stat-n { font-size: 1.9rem; letter-spacing: -.03em; }
+.orbit-stats .stat-l { font-size: .9rem; }
+
+/* partner card v3 */
+.pgrid .pcard, .pgrid:hover .pcard { opacity: 1; filter: none; }
+.pcard { aspect-ratio: auto; display: block; border-radius: 28px; background: var(--panel); }
+.pcard-link { position: relative; inset: auto; display: block; padding: 0; }
+.pcard-media { position: relative; height: 230px; overflow: hidden; inset: auto; }
+.pcard-media .photo { position: absolute; inset: 0; }
+.pcard-media::after { background: linear-gradient(180deg, rgba(8,22,19,.28) 0%, rgba(8,22,19,0) 35%); }
+.pcard-num { position: absolute; z-index: 2; top: 16px; left: 18px; font-size: .74rem; font-weight: 700; letter-spacing: .18em; color: #fff; text-shadow: 0 1px 10px rgba(0,0,0,.5); }
+.pcard-media .deal { position: absolute; z-index: 2; top: 14px; right: 14px; }
+.pcard-logo { position: relative; z-index: 3; margin: -62px 0 0 22px; width: fit-content; transform: translateZ(50px); }
+.pcard-body { position: relative; z-index: 2; transform: none; padding: 16px 24px 26px; }
+.pcard-body .badge { display: inline-block; margin-bottom: 10px; }
+.pcard h3 { margin: 0 70px 8px 0; font-size: clamp(1.5rem, 2vw, 1.85rem); }
+.pcard-offer { color: var(--muted); }
+.pcard-go { position: absolute; right: 22px; bottom: 24px; width: 54px; height: 54px; border-radius: 50%; background: var(--accent); color: var(--ink); display: grid; place-items: center; transition: transform .6s var(--ease); }
+.pcard-go svg { width: 22px; height: 22px; }
+.pcard:hover .pcard-go { transform: rotate(-45deg) scale(1.08); }
+.pcard:hover { border-color: rgba(244,180,0,.7); box-shadow: 0 30px 80px -24px rgba(244,180,0,.3); }
+@media (min-width: 900px) { .pgrid > li:nth-child(3n+2) { margin-top: 0; } .pgrid > li:nth-child(even) { margin-top: 44px; } .pgrid.small > li:nth-child(even) { margin-top: 0; } }

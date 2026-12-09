@@ -1,6 +1,6 @@
 import Hero from '../components/Hero'
 import Container from '../components/Container'
-import ScrollWords from '../components/ScrollWords'
+import OrbitScene from '../components/OrbitScene'
 import Counter from '../components/Counter'
 import Reveal from '../components/Reveal'
 import Marquee from '../components/Marquee'
@@ -11,8 +11,6 @@ import Magnetic from '../components/Magnetic'
 import LogoTile from '../components/LogoTile'
 import TransitionLink from '../components/TransitionLink'
 import { categories, partners, stats, bySlug } from '../data/partners'
-
-const STATEMENT = 'Six worlds. Twenty partners. One simple promise: every offer is open to every customer.'
 
 const Icon = ({ d }) => <svg viewBox="0 0 24 24" aria-hidden="true"><path d={d} fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" /></svg>
 const ICONS = {
@@ -43,12 +41,15 @@ export default function Home() {
           </span>
         ))}
       </Marquee>
-      <section className="statement">
-        <Container><ScrollWords text={STATEMENT} /></Container>
-      </section>
-      <section className="stats" aria-label="At a glance">
+      <section className="orbit" aria-label="Partners">
+        <Container className="orbit-head">
+          <p className="eyebrow">{stats.partners} partners</p>
+          <SplitText as="h2" className="section-title" mode="words" trigger="scroll" text="Twenty partners. One *simple* promise." />
+          <p className="orbit-sub">Every offer is open to every customer. Drag the ring to spin it, then tap a card to see what it offers.</p>
+        </Container>
+        <OrbitScene />
         <Container>
-          <div className="stats-panel">
+          <div className="orbit-stats">
             <Stat i={0} icon="grid" label="categories"><Counter to={stats.categories} /></Stat>
             <Stat i={1} icon="people" label="partners"><Counter to={stats.partners} /></Stat>
             <Stat i={2} icon="percent" label="top discount"><Counter to={stats.maxDiscount} suffix="%" /></Stat>

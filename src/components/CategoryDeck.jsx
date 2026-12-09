@@ -58,7 +58,7 @@ export default function CategoryDeck() {
         const next = cards[i + 1]
         if (!next) return
         gsap.fromTo(card, { scale: 1, filter: 'brightness(1)' }, {
-          scale: 0.94, filter: 'brightness(0.55)', transformOrigin: '50% 0%', ease: 'none',
+          scale: 0.94, filter: 'brightness(0.78)', transformOrigin: '50% 0%', ease: 'none',
           scrollTrigger: { trigger: next, start: 'top 85%', end: 'top 14%', scrub: true },
         })
       })
