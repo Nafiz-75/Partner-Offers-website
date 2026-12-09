@@ -36,8 +36,8 @@ export default function Hero() {
         </motion.p>
         <motion.div className="hero-cta" initial={{ opacity: 0, y: 20 }} animate={ready ? { opacity: 1, y: 0 } : {}} transition={{ delay: 1.05, duration: 1, ease: [0.16, 1, 0.3, 1] }}>
           <Magnetic>
-            <a href="#categories" className="btn" onClick={(e) => { e.preventDefault(); scrollToY(document.getElementById('categories').offsetTop - 20) }}>
-              Explore the six worlds <span aria-hidden="true">↓</span>
+            <a href="#categories" className="cta" onClick={(e) => { e.preventDefault(); scrollToY(document.getElementById('categories').offsetTop - 20) }}>
+              <span className="cta-text">Explore the six worlds</span><span className="cta-chip" aria-hidden="true"><svg viewBox="0 0 24 24" style={{ transform: 'rotate(90deg)' }}><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" /></svg></span>
             </a>
           </Magnetic>
         </motion.div>

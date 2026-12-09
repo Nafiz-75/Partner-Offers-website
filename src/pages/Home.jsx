@@ -4,6 +4,7 @@ import ScrollWords from '../components/ScrollWords'
 import Counter from '../components/Counter'
 import Reveal from '../components/Reveal'
 import Marquee from '../components/Marquee'
+import PhotoRibbon from '../components/PhotoRibbon'
 import CategoryDeck from '../components/CategoryDeck'
 import SplitText from '../components/SplitText'
 import Magnetic from '../components/Magnetic'
@@ -38,14 +39,15 @@ export default function Home() {
           <Stat i={3} label="months, the longest instalment tenure"><Counter to={stats.maxTenure} /></Stat>
         </Container>
       </section>
+      <PhotoRibbon />
       <CategoryDeck />
       <section className="closer">
         <Container className="closer-in">
           <SplitText as="h2" className="section-title" mode="words" trigger="scroll" text="Not sure where to *begin?*" />
           <Reveal delay={0.2}>
             <Magnetic>
-              <TransitionLink to={`/c/${categories[3].slug}`} label={categories[3].name} className="btn btn-solid" data-cursor="Go">
-                Start with Hotels & Resorts <span aria-hidden="true">→</span>
+              <TransitionLink to={`/c/${categories[3].slug}`} label={categories[3].name} className="cta" data-cursor="Go">
+                <span className="cta-text">Start with Hotels & Resorts</span><span className="cta-chip" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" /></svg></span>
               </TransitionLink>
             </Magnetic>
           </Reveal>

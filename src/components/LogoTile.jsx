@@ -8,12 +8,12 @@ export default function LogoTile({ partner, cat, size = 'md', className = '' }) 
   return (
     <div className={`logo-tile ${size} ${partner.logoBg === 'dark' ? 'is-dark' : ''} ${src ? '' : 'is-mono'} ${className}`} style={{ '--c': cat.bg, '--cf': cat.fg, '--cd': cat.deep }}>
       {src
-        ? <img src={src} alt={`${partner.name} logo`} loading="lazy" draggable="false" />
+        ? <img src={src} alt={`${partner.name} logo`} decoding="async" draggable="false" />
         : (
           <span className="mono" role="img" aria-label={`${partner.name} monogram`}>
             <svg viewBox="0 0 100 100" aria-hidden="true">
-              <circle cx="50" cy="50" r="46" fill="none" stroke="#f0785a" strokeWidth="1" strokeDasharray="1 5" strokeLinecap="round" className="mono-ring" />
-              <circle cx="50" cy="50" r="38" fill="none" stroke="#f0785a" strokeOpacity=".4" strokeWidth=".8" />
+              <circle cx="50" cy="50" r="46" fill="none" stroke="#7cf0cb" strokeWidth="1" strokeDasharray="1 5" strokeLinecap="round" className="mono-ring" />
+              <circle cx="50" cy="50" r="38" fill="none" stroke="#7cf0cb" strokeOpacity=".4" strokeWidth=".8" />
             </svg>
             <i>{initials(partner.name)}</i>
           </span>

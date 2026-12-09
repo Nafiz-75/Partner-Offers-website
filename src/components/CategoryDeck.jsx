@@ -5,14 +5,12 @@ import Container from './Container'
 import SplitText from './SplitText'
 import TransitionLink from './TransitionLink'
 import Magnetic from './Magnetic'
-import LogoTile from './LogoTile'
 import Photo from './Photo'
 import { categories, partnersOf, countLabel } from '../data/partners'
 import { photoFor } from '../data/photos'
 
 function DeckCard({ cat, i }) {
   const list = partnersOf(cat.slug)
-  const shown = list.filter((p) => p.logo).slice(0, 4)
   const px = useMotionValue(0.5), py = useMotionValue(0.5)
   const sx = useSpring(px, { stiffness: 80, damping: 20 }), sy = useSpring(py, { stiffness: 80, damping: 20 })
   const rx = useTransform(sy, [0, 1], [2.5, -2.5]), ry = useTransform(sx, [0, 1], [-3.5, 3.5])
@@ -36,16 +34,10 @@ function DeckCard({ cat, i }) {
             <p className="deck-blurb">{cat.blurb}</p>
             <div className="deck-foot">
               <Magnetic>
-                <TransitionLink to={`/c/${cat.slug}`} label={cat.name} className="btn" data-cursor="Enter">
-                  Explore <span aria-hidden="true">→</span>
+                <TransitionLink to={`/c/${cat.slug}`} label={cat.name} className="cta" data-cursor="Enter">
+                  <span className="cta-text">Explore {cat.name}</span><span className="cta-chip" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" /></svg></span>
                 </TransitionLink>
               </Magnetic>
-              {shown.length > 0 && (
-                <ul className="deck-logos" aria-label="Some partners">
-                  {shown.map((p) => <li key={p.slug}><LogoTile partner={p} cat={cat} size="xs" /></li>)}
-                  {list.length > shown.length && <li className="more">+{list.length - shown.length}</li>}
-                </ul>
-              )}
             </div>
           </div>
         </div>

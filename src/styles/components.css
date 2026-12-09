@@ -65,14 +65,14 @@
 .photo.is-in img { opacity: 1; transform: scale(1); }
 
 /* ───── Logo plate ───── */
-.logo-tile { --s: 150px; width: var(--s); aspect-ratio: 1; border-radius: 16px; background: var(--bone); border: 1px solid rgba(255,255,255,.4); display: grid; place-items: center; padding: 14%; overflow: hidden; position: relative; flex-shrink: 0; box-shadow: 0 18px 40px -14px rgba(0,0,0,.6); }
-.logo-tile.is-dark { background: #1d1a15; border-color: var(--line); }
+.logo-tile { --s: 150px; width: var(--s); aspect-ratio: 1; border-radius: 16px; background: var(--bone); border: 1px solid rgba(255,255,255,.4); display: grid; place-items: center; padding: calc(var(--s) * .14); overflow: hidden; position: relative; flex-shrink: 0; box-shadow: 0 18px 40px -14px rgba(0,0,0,.6); }
+.logo-tile.is-dark { background: #0e211d; border-color: var(--line); }
 .logo-tile img { width: 100%; height: 100%; object-fit: contain; }
-.logo-tile.xs { --s: 46px; border-radius: 10px; padding: 8%; box-shadow: none; }
+.logo-tile.xs { --s: 46px; border-radius: 10px; padding: calc(var(--s) * .08); box-shadow: none; }
 .logo-tile.md { --s: 110px; }
 .logo-tile.lg { --s: 120px; }
-.logo-tile.xl { --s: clamp(150px, 17vw, 230px); border-radius: 22px; padding: 12%; }
-.logo-tile.is-mono { padding: 0; background: #1a1713; border-color: var(--line); }
+.logo-tile.xl { --s: clamp(150px, 17vw, 230px); border-radius: 22px; padding: calc(var(--s) * .12); }
+.logo-tile.is-mono { padding: 0; background: #0e211d; border-color: var(--line); }
 .logo-tile .mono { position: relative; width: 74%; aspect-ratio: 1; display: grid; place-items: center; }
 .logo-tile .mono svg { position: absolute; inset: 0; width: 100%; height: 100%; }
 .mono-ring { transform-origin: 50% 50%; animation: spin 40s linear infinite; }
@@ -81,25 +81,27 @@
 
 /* ───── Partner card: 3D tilt + light glare ───── */
 .pcard-wrap { perspective: 1100px; }
-.pcard { position: relative; transform-style: preserve-3d; border-radius: var(--radius); background: var(--panel); border: 1px solid var(--line); overflow: hidden; height: 100%; transition: border-color .5s; will-change: transform; }
-.pcard:hover { border-color: rgba(196, 169, 114, .55); }
-.pcard-link { display: block; height: 100%; }
-.pcard-media { position: relative; height: 190px; overflow: hidden; }
+.pcard { position: relative; transform-style: preserve-3d; border-radius: 26px; background: var(--panel); border: 1px solid var(--line); overflow: hidden; aspect-ratio: 4 / 5.3; transition: border-color .5s, opacity .5s, filter .5s, box-shadow .6s; will-change: transform; }
+.pgrid:hover .pcard { opacity: .55; filter: saturate(.7); }
+.pgrid .pcard:hover { opacity: 1; filter: none; border-color: rgba(124,240,203,.7); box-shadow: 0 30px 80px -20px rgba(124,240,203,.28); }
+.pcard-link { position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: space-between; padding: 20px; }
+.pcard-media { position: absolute; inset: 0; z-index: 0; }
 .pcard-media .photo { position: absolute; inset: 0; }
-.pcard-media .photo img { transition: transform 1.2s var(--ease), opacity 1s; }
-.pcard:hover .pcard-media .photo img { transform: scale(1.07); }
-.pcard-media::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(8,22,19,.1), rgba(8,22,19,.72)); }
-.pcard-logo { position: relative; z-index: 3; margin: -46px 0 0 22px; width: fit-content; transform: translateZ(50px); }
-.pcard-body { padding: 18px 22px 24px; position: relative; }
-.pcard-idx { font-size: .7rem; font-weight: 600; letter-spacing: .2em; color: var(--accent); }
-.pcard h3 { font-family: var(--serif); font-weight: 400; font-size: clamp(1.55rem, 2.1vw, 1.95rem); line-height: 1.08; margin: 6px 56px 10px 0; text-wrap: balance; }
-.pcard-offer { color: var(--muted); font-size: .92rem; }
-.pcard-go { position: absolute; right: 20px; bottom: 22px; width: 42px; height: 42px; border-radius: 50%; border: 1px solid var(--line); display: grid; place-items: center; transition: transform .6s var(--ease), background .4s, color .4s, border-color .4s; }
-.pcard-go svg { width: 18px; height: 18px; }
-.pcard:hover .pcard-go { background: var(--accent); color: var(--ink); border-color: var(--accent); transform: rotate(-45deg); }
+.pcard-media .photo img { transition: transform 1.4s var(--ease), opacity 1s; }
+.pcard:hover .pcard-media .photo img { transform: scale(1.09); }
+.pcard-media::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(8,22,19,.45) 0%, rgba(8,22,19,0) 32%, rgba(8,22,19,.55) 62%, rgba(8,22,19,.96) 100%); }
+.pcard-top { position: relative; z-index: 2; display: flex; justify-content: space-between; align-items: flex-start; transform: translateZ(50px); }
+.pcard-body { position: relative; z-index: 2; transform: translateZ(40px); }
+.pcard-idx { font-size: .72rem; font-weight: 600; letter-spacing: .22em; color: var(--accent); }
+.pcard h3 { font-family: var(--serif); font-weight: 500; font-size: clamp(1.6rem, 2.3vw, 2.15rem); line-height: 1.06; letter-spacing: -.03em; margin: 8px 0 8px; text-wrap: balance; }
+.pcard-offer { color: #c4d6cf; font-size: .92rem; }
+.pcard-cta { display: inline-flex; align-items: center; gap: 10px; margin-top: 18px; padding: 11px 20px; border-radius: 99px; background: var(--accent); color: var(--ink); font-weight: 600; font-size: .86rem; opacity: 0; transform: translateY(14px); transition: opacity .5s var(--ease), transform .6s var(--ease); }
+.pcard-cta i { font-style: normal; transition: transform .5s var(--ease); }
+.pcard:hover .pcard-cta, .pcard:focus-within .pcard-cta { opacity: 1; transform: none; }
+.pcard:hover .pcard-cta i { transform: translateX(5px); }
+@media (hover: none) { .pcard-cta { opacity: 1; transform: none; } }
 .glare { position: absolute; inset: 0; z-index: 4; pointer-events: none; opacity: 0; transition: opacity .4s; mix-blend-mode: soft-light; }
 .pcard:hover .glare, .deck-card:hover .glare { opacity: 1; }
-.badge { position: absolute; top: 14px; right: 14px; z-index: 5; font-size: .66rem; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; padding: 6px 12px; border-radius: 99px; background: var(--accent); color: var(--ink); transform: translateZ(60px); }
 
 /* ───── Offer row ───── */
 .offer { display: grid; grid-template-columns: minmax(150px, 30%) 1fr; gap: clamp(20px, 4vw, 56px); align-items: center; padding: clamp(28px, 4.4vw, 52px) clamp(8px, 2vw, 28px); border-bottom: 1px solid var(--line); position: relative; transition: background .6s var(--ease); }
@@ -144,3 +146,14 @@
 .credits { margin-top: 12px; font-size: .84rem; color: var(--muted); } .credits summary { cursor: pointer; font-weight: 600; color: var(--text); }
 .credits ul { margin-top: 8px; display: grid; gap: 4px; max-height: 240px; overflow: auto; } .credits a { text-decoration: underline; text-underline-offset: 3px; }
 @media (max-width: 860px) { .footer-grid { grid-template-columns: 1fr; gap: 36px; } .menu-inner { grid-template-columns: 1fr; } .menu-preview { display: none; } }
+
+.badge { z-index: 5; font-size: .66rem; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; padding: 7px 13px; border-radius: 99px; background: var(--accent); color: var(--ink); }
+
+/* Primary call to action */
+.cta { position: relative; display: inline-flex; align-items: center; gap: 18px; padding: 9px 9px 9px 30px; border-radius: 99px; background: var(--accent); color: var(--ink); font-weight: 600; font-size: 1.02rem; letter-spacing: -.005em; box-shadow: 0 0 0 0 rgba(124,240,203,.55), 0 18px 50px -14px rgba(124,240,203,.55); animation: cta-pulse 2.6s ease-out infinite; transition: transform .5s var(--ease), background .4s; }
+.cta:hover, .cta:focus-visible { animation-play-state: paused; background: #fff; }
+.cta-chip { width: 52px; height: 52px; border-radius: 50%; background: var(--ink); color: var(--accent); display: grid; place-items: center; transition: transform .6s var(--ease), background .4s; }
+.cta-chip svg { width: 22px; height: 22px; }
+.cta:hover .cta-chip { transform: rotate(-45deg) scale(1.08); }
+@keyframes cta-pulse { 0% { box-shadow: 0 0 0 0 rgba(124,240,203,.5), 0 18px 50px -14px rgba(124,240,203,.55); } 70%, 100% { box-shadow: 0 0 0 22px rgba(124,240,203,0), 0 18px 50px -14px rgba(124,240,203,.55); } }
+@media (prefers-reduced-motion: reduce) { .cta { animation: none; } }

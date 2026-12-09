@@ -7,7 +7,7 @@
   --ink: #0c1a17;
   --text: #e9f0ed;
   --muted: #8ea9a1;
-  --accent: #f0785a;
+  --accent: #7cf0cb;
   --line: rgba(233,240,237, .14);
   --line-dark: rgba(12,26,23, .16);
 
@@ -61,7 +61,7 @@ button { font: inherit; color: inherit; cursor: pointer; border: 0; background: 
 .cursor-dot { display: none; }
 .cursor-ring { position: fixed; left: 0; top: 0; z-index: 10001; pointer-events: none; display: none; width: 34px; height: 34px; margin: -17px 0 0 -17px; border-radius: 50%; border: 1px solid rgba(233,240,237, .55); place-items: center; transition: width .45s var(--ease), height .45s var(--ease), margin .45s var(--ease), background .3s; }
 .has-cursor .cursor-ring { display: grid; }
-.cursor-ring span { font: 600 11px/1 var(--sans); letter-spacing: .12em; text-transform: uppercase; opacity: 0; transition: opacity .25s; color: var(--ink); }
+.cursor-ring span { text-align: center; max-width: 70px; font: 600 11px/1 var(--sans); letter-spacing: .12em; text-transform: uppercase; opacity: 0; transition: opacity .25s; color: var(--ink); }
 .cursor-ring[data-state="link"] { background: rgba(233,240,237,.08); width: 52px; height: 52px; margin: -26px 0 0 -26px; }
 .cursor-ring[data-state="label"] { width: 88px; height: 88px; margin: -44px 0 0 -44px; background: var(--bone); }
 .cursor-ring[data-state="label"] span { opacity: 1; }
