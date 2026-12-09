@@ -9,6 +9,18 @@ const cardVariants = { hidden: { opacity: 0, y: 50, rotate: -1.2 }, show: { opac
 export default function OfferRow({ offer, partner, cat }) {
   const pct = /^(\d+)%$/.exec(offer.figure)
   const num = /^\d+$/.test(offer.figure)
+  if (!pct && !num) return (
+    <motion.li className="coupon is-note" variants={cardVariants} whileHover={{ y: -4 }} transition={{ type: 'spring', stiffness: 260, damping: 22 }}>
+      <div className="note-top">
+        <span className="note-check" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" /></svg></span>
+        <span className="note-name">{partner.name}</span>
+        <span className="note-pill">{offer.figure}</span>
+      </div>
+      <h3>{offer.title}</h3>
+      <p>{offer.detail}</p>
+      {offer.chips.length > 0 && <ul className="chips">{offer.chips.map((c) => <li key={c}>{c}</li>)}</ul>}
+    </motion.li>
+  )
   return (
     <motion.li className="coupon" variants={cardVariants} whileHover={{ y: -6 }} transition={{ type: 'spring', stiffness: 260, damping: 22 }}>
       <div className="coupon-stub">

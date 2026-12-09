@@ -292,3 +292,20 @@
 .co-go { align-self: center; width: 42px; height: 42px; border-radius: 50%; display: grid; place-items: center; background: var(--accent); color: var(--ink); transition: transform .6s var(--ease); }
 .co-go svg { width: 18px; height: 18px; }
 .chip-offer:hover .co-go { transform: rotate(-45deg) scale(1.1); }
+
+/* minimal strip chips */
+.offer-strip { padding: 20px 0; }
+.chip-offer { gap: 12px; align-items: center; margin-right: 12px; padding: 7px 8px 7px 7px; border-radius: 99px; overflow: visible; }
+.chip-offer:hover, .chip-offer:focus-visible { transform: translateY(-3px); box-shadow: 0 16px 30px -18px rgba(0,0,0,.6); }
+.chip-offer .logo-tile { margin: 0; }
+.co-text { gap: 0; padding-right: 6px; } .co-text b { font-size: .92rem; } .co-text small { font-size: .76rem; }
+.co-pct { font-weight: 700; font-size: .86rem; letter-spacing: -.01em; background: var(--accent); color: var(--ink); padding: 8px 13px; border-radius: 99px; transition: transform .5s var(--ease); }
+.chip-offer:hover .co-pct { transform: scale(1.08); }
+
+/* offers without a percentage */
+.coupon.is-note { display: block; padding: clamp(20px, 2.4vw, 28px); border-radius: 26px; justify-self: start; width: 100%; max-width: 640px; }
+.note-top { display: flex; align-items: center; gap: 12px; margin-bottom: 18px; }
+.note-check { width: 38px; height: 38px; border-radius: 50%; background: var(--accent); color: var(--ink); display: grid; place-items: center; flex: none; } .note-check svg { width: 20px; height: 20px; }
+.note-name { font-size: .86rem; font-weight: 600; color: var(--muted); }
+.note-pill { margin-left: auto; font-size: .68rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--accent-text); border: 1px solid currentColor; padding: 6px 12px; border-radius: 99px; }
+.coupon.is-note h3 { font-size: clamp(1.2rem, 1.8vw, 1.45rem); }
