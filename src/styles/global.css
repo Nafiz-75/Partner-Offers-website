@@ -1,21 +1,21 @@
 :root {
-  /* Two neutrals + one metal. Colour comes from photography. */
-  --bg: #0c0b09;
-  --bg-2: #14120f;
-  --panel: #191612;
-  --bone: #ebe4d4;
-  --ink: #15130f;
-  --text: #ece5d5;
-  --muted: #a69e8f;
-  --accent: #c4a972;
-  --line: rgba(236, 229, 213, .14);
-  --line-dark: rgba(21, 19, 15, .16);
+  /* Deep forest, cool mist, one coral. Colour comes from photography. */
+  --bg: #0a1a17;
+  --bg-2: #0f2521;
+  --panel: #14302a;
+  --bone: #e6eeea;
+  --ink: #0c1a17;
+  --text: #e9f0ed;
+  --muted: #8ea9a1;
+  --accent: #f0785a;
+  --line: rgba(233,240,237, .14);
+  --line-dark: rgba(12,26,23, .16);
 
   --header-h: 76px;
   --gutter: clamp(20px, 4vw, 56px);
   --measure: 1280px;
-  --serif: 'Cormorant Garamond', 'Iowan Old Style', Georgia, serif;
-  --sans: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --serif: 'Poppins', -apple-system, 'SF Pro Display', system-ui, sans-serif;
+  --sans: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'SF Pro Display', 'Inter', system-ui, 'Segoe UI', sans-serif;
   --ease: cubic-bezier(.16, 1, .3, 1);
   --radius: 22px;
 }
@@ -59,10 +59,10 @@ button { font: inherit; color: inherit; cursor: pointer; border: 0; background: 
 
 /* Cursor: native pointer stays; a soft ring trails it */
 .cursor-dot { display: none; }
-.cursor-ring { position: fixed; left: 0; top: 0; z-index: 10001; pointer-events: none; display: none; width: 34px; height: 34px; margin: -17px 0 0 -17px; border-radius: 50%; border: 1px solid rgba(236, 229, 213, .55); place-items: center; transition: width .45s var(--ease), height .45s var(--ease), margin .45s var(--ease), background .3s; }
+.cursor-ring { position: fixed; left: 0; top: 0; z-index: 10001; pointer-events: none; display: none; width: 34px; height: 34px; margin: -17px 0 0 -17px; border-radius: 50%; border: 1px solid rgba(233,240,237, .55); place-items: center; transition: width .45s var(--ease), height .45s var(--ease), margin .45s var(--ease), background .3s; }
 .has-cursor .cursor-ring { display: grid; }
 .cursor-ring span { font: 600 11px/1 var(--sans); letter-spacing: .12em; text-transform: uppercase; opacity: 0; transition: opacity .25s; color: var(--ink); }
-.cursor-ring[data-state="link"] { background: rgba(236,229,213,.08); width: 52px; height: 52px; margin: -26px 0 0 -26px; }
+.cursor-ring[data-state="link"] { background: rgba(233,240,237,.08); width: 52px; height: 52px; margin: -26px 0 0 -26px; }
 .cursor-ring[data-state="label"] { width: 88px; height: 88px; margin: -44px 0 0 -44px; background: var(--bone); }
 .cursor-ring[data-state="label"] span { opacity: 1; }
 .cursor-ring[data-press] { transform: scale(.88); }

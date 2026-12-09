@@ -67,7 +67,7 @@ export default function HeroScene({ onFail }) {
       const scene = new THREE.Scene(), group = new THREE.Group(); scene.add(group)
       const camera = new THREE.PerspectiveCamera(38, 1, 0.1, 60)
       const geo = new THREE.PlaneGeometry(1, 1, 28, 28)
-      const bg = new THREE.Color('#0c0b09')
+      const bg = new THREE.Color('#0a1a17')
       const loader = new THREE.TextureLoader()
       const base = import.meta.env.BASE_URL
       const meshes = [], textures = []

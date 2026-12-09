@@ -12,7 +12,7 @@ export default function PartnerCard({ partner, cat, index = 0 }) {
   const sx = useSpring(px, { stiffness: 150, damping: 20 }), sy = useSpring(py, { stiffness: 150, damping: 20 })
   const rotateY = useTransform(sx, [0, 1], [-7, 7]), rotateX = useTransform(sy, [0, 1], [6, -6])
   const gx = useTransform(sx, (v) => v * 100), gy = useTransform(sy, (v) => v * 100)
-  const glare = useMotionTemplate`radial-gradient(360px circle at ${gx}% ${gy}%, rgba(255, 238, 205, .22), transparent 65%)`
+  const glare = useMotionTemplate`radial-gradient(360px circle at ${gx}% ${gy}%, rgba(190,255,235, .22), transparent 65%)`
   const move = (e) => { const r = ref.current.getBoundingClientRect(); px.set((e.clientX - r.left) / r.width); py.set((e.clientY - r.top) / r.height) }
   const leave = () => { px.set(0.5); py.set(0.5) }
 
