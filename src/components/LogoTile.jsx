@@ -6,7 +6,7 @@ export const initials = (name) =>
 export default function LogoTile({ partner, cat, size = 'md', className = '' }) {
   const src = partner.logo ? `${import.meta.env.BASE_URL}${partner.logo}` : null
   return (
-    <div className={`logo-tile ${size} ${partner.logoBg === 'dark' ? 'is-dark' : ''} ${src ? '' : 'is-mono'} ${className}`} style={{ '--c': cat.bg, '--cf': cat.fg, '--cd': cat.deep }}>
+    <div className={`logo-tile ${size} ${partner.logoArt ? 'is-art' : partner.logoBg === 'dark' ? 'is-dark' : ''} ${src ? '' : 'is-mono'} ${className}`} style={partner.logoFill ? { background: partner.logoFill } : undefined}>
       {src
         ? <img src={src} alt={`${partner.name} logo`} decoding="async" draggable="false" />
         : (

@@ -70,25 +70,25 @@ export const partners = [
   /* ───────── 01 Lifestyle ───────── */
   {
     slug: 'urban-attire', name: 'Urban Attire', category: 'lifestyle',
-    logo: 'logos/urban-attire.webp', logoBg: 'light', url: 'https://urban-attire.com/',
+    logo: 'logos/urban-attire.webp', logoArt: true, url: 'https://urban-attire.com/',
     teaser: 'Open to all customers',
     offers: allCustomers(),
   },
   {
     slug: 'heritage-and-co', name: 'Heritage & Co.', category: 'lifestyle',
-    logo: 'logos/heritage-co.webp', logoBg: 'light', url: 'https://www.heritageandco.co.uk/',
+    logo: 'logos/heritage-co.webp', logoArt: true, url: 'https://www.heritageandco.co.uk/',
     teaser: 'Open to all customers',
     offers: allCustomers(),
   },
   {
     slug: 'trend-avenue', name: 'Trend Avenue', category: 'lifestyle',
-    logo: 'logos/trend-avenue.webp', logoBg: 'dark', url: 'https://trendavenue.net/en/',
+    logo: 'logos/trend-avenue.webp', logoArt: true, url: 'https://trendavenue.net/en/',
     teaser: 'Open to all customers',
     offers: allCustomers(),
   },
   {
     slug: 'vision-optics', name: 'Vision Optics', category: 'lifestyle',
-    logo: 'logos/vision-optics.webp', logoBg: 'dark', url: 'https://www.voptics.com/',
+    logo: 'logos/vision-optics.webp', logoArt: true, logoFill: '#446183', url: 'https://www.voptics.com/',
     teaser: 'Open to all customers',
     offers: allCustomers(),
   },
@@ -96,19 +96,19 @@ export const partners = [
   /* ───────── 02 Restaurant ───────── */
   {
     slug: 'the-grand-bistro', name: 'The Grand Bistro', category: 'restaurant',
-    logo: 'logos/grand-bistro.webp', logoBg: 'light', url: 'https://grandbistro.in/',
+    logo: 'logos/grand-bistro.webp', logoArt: true, url: 'https://grandbistro.in/',
     teaser: 'Open to all customers',
     offers: allCustomers(),
   },
   {
     slug: 'the-food-collective', name: 'The Food Collective', category: 'restaurant',
-    logo: null, url: 'https://the-food-collective.com/', isNew: true,
+    logo: 'logos/food-collective.webp', logoArt: true, url: 'https://the-food-collective.com/', isNew: true,
     teaser: '12% off the total bill',
     offers: [o('12%', 'Off the total bill', 'A 12% discount on the total bill, applicable to all customers.', ['New partner', 'All customers'])],
   },
   {
     slug: 'plate-and-palate', name: 'Plate & Palate', category: 'restaurant',
-    logo: 'logos/plate-palate.webp', logoBg: 'light', url: 'https://palateandplate.com/', isNew: true,
+    logo: 'logos/plate-palate.webp', logoArt: true, url: 'https://palateandplate.com/', isNew: true,
     teaser: 'Newly added partner',
     offers: [o('New', 'Newly added partner', 'Plate & Palate joins the programme in this revision.', ['New partner', 'No percentage published in the brief'])],
   },
@@ -124,7 +124,7 @@ export const partners = [
   /* ───────── 04 Hotels & Resorts ───────── */
   {
     slug: 'green-valley-resort', name: 'Green Valley Resort', category: 'hotels-resorts',
-    logo: null, url: 'https://greenvalley.com.np/',
+    logo: 'logos/green-valley.webp', logoArt: true, url: 'https://greenvalley.com.np/',
     teaser: 'Up to 55% off rooms',
     offers: [
       o('55%', 'Selected room categories', '55% discount on selected room categories: Deluxe King/Twin, Premium Twin and Executive Suite.', ['May – September', 'Deluxe King/Twin', 'Premium Twin', 'Executive Suite'], 'Season one'),
@@ -133,7 +133,7 @@ export const partners = [
   },
   {
     slug: 'the-highland-grand', name: 'The Highland Grand', category: 'hotels-resorts',
-    logo: 'logos/highland-grand.webp', logoBg: 'light', url: 'https://www.grandhighlandhotel.com/',
+    logo: 'logos/highland-grand.webp', logoArt: true, url: 'https://www.grandhighlandhotel.com/',
     teaser: '45% off rooms & banquets',
     offers: [
       o('45%', 'Published room rack rate', '45% discount on the published room rack rate.', ['Rooms']),
@@ -146,7 +146,7 @@ export const partners = [
   },
   {
     slug: 'ocean-crest-resort', name: 'Ocean Crest Resort', category: 'hotels-resorts',
-    logo: 'logos/ocean-crest.webp', logoBg: 'light', url: 'https://www.oceancrestresort.com/overview',
+    logo: 'logos/ocean-crest.webp', logoArt: true, url: 'https://www.oceancrestresort.com/overview',
     teaser: 'Up to 50% off rooms',
     offers: [
       o('50%', 'Up to, on published room rates', 'Up to 50% discount on published room rates.', ['Up to', 'Room rates'], 'Choose one'),
@@ -155,13 +155,13 @@ export const partners = [
   },
   {
     slug: 'lakeview-resort-purbachal', name: 'Lakeview Resort Purbachal', category: 'hotels-resorts',
-    logo: null, url: 'https://www.hotellakeview.com.bd/', nameNote: 'Resort name revised',
+    logo: 'logos/lakeview.webp', logoArt: true, url: 'https://www.hotellakeview.com.bd/', nameNote: 'Resort name revised',
     teaser: 'Listed partner',
     offers: [o('Stay', 'Listed partner', 'Written as “Lakeview Resort Purbachal” in the revised list.', ['Name revision', 'No percentage published in the brief'])],
   },
   {
     slug: 'lakeview-resort-gazipur', name: 'Lakeview Resort Gazipur', category: 'hotels-resorts',
-    logo: null, url: 'https://www.hotellakeview.com.bd/', nameNote: 'Resort name revised',
+    logo: 'logos/lakeview.webp', logoArt: true, url: 'https://www.hotellakeview.com.bd/', nameNote: 'Resort name revised',
     teaser: 'Listed partner',
     offers: [o('Stay', 'Listed partner', 'Written as “Lakeview Resort Gazipur” in the revised list.', ['Name revision', 'No percentage published in the brief'])],
   },
@@ -179,7 +179,7 @@ export const partners = [
   },
   {
     slug: 'mountain-escape-resorts', name: 'Mountain Escape Resorts', category: 'hotels-resorts',
-    logo: 'logos/mountain-escape.webp', logoBg: 'light', url: 'https://mountainescape.com.au/',
+    logo: 'logos/mountain-escape.webp', logoArt: true, url: 'https://mountainescape.com.au/',
     teaser: 'Up to 50% off rooms',
     offers: [
       o('50%', 'Room accommodation', '50% discount on room accommodation during the Off-Peak Season.', ['Off-Peak', 'April – October'], 'Off-peak'),
@@ -202,7 +202,7 @@ export const partners = [
   },
   {
     slug: 'wellcare-medical-centre', name: 'Wellcare Medical Centre', category: 'beauty-wellness',
-    logo: null, url: 'https://welcare.co.in/', retained: true,
+    logo: 'logos/wellcare.webp', logoArt: true, url: 'https://welcare.co.in/', retained: true,
     teaser: 'Up to 50% off wellness',
     offers: [
       o('50%', 'Wellness & slimming packages', 'Up to 50% discount on selected wellness and slimming packages.', ['Up to', 'Selected packages', 'Existing offer retained']),
@@ -213,7 +213,7 @@ export const partners = [
   /* ───────── 06 Travel & OTA ───────── */
   {
     slug: 'skyroute-airlines', name: 'SkyRoute Airlines', category: 'travel-ota',
-    logo: 'logos/skyroute.webp', logoBg: 'dark', url: 'https://skyroutetravel.com/',
+    logo: 'logos/skyroute.webp', logoArt: true, url: 'https://skyroutetravel.com/',
     teaser: 'InstaBuy retained',
     offers: [
       o('InstaBuy', 'InstaBuy offers retained', 'InstaBuy offers are retained.', ['Retained'], 'Kept as is'),
@@ -223,7 +223,7 @@ export const partners = [
   },
   {
     slug: 'horizon-airways', name: 'Horizon Airways', category: 'travel-ota',
-    logo: 'logos/horizon.webp', logoBg: 'light', url: 'https://horizonairways.com/',
+    logo: 'logos/horizon.webp', logoArt: true, url: 'https://horizonairways.com/',
     teaser: 'Up to 12% off',
     offers: [
       o('12%', 'Up to, discount', 'Up to 12% discount.', ['Up to']),

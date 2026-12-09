@@ -15,9 +15,14 @@ function drawLogo(p, logo) {
   const cv = document.createElement('canvas'); cv.width = cv.height = S
   const c = cv.getContext('2d'), dark = p.logoBg === 'dark'
   c.save(); c.shadowColor = 'rgba(0,0,0,.42)'; c.shadowBlur = 38; c.shadowOffsetY = 16
-  c.fillStyle = dark ? '#0e211d' : '#ffffff'; rr(c, PAD, PAD, PLATE, PLATE, 92); c.fill(); c.restore()
-  c.strokeStyle = dark ? 'rgba(233,240,237,.2)' : 'rgba(12,26,23,.1)'; c.lineWidth = 3; rr(c, PAD + 1.5, PAD + 1.5, PLATE - 3, PLATE - 3, 90); c.stroke()
-  if (logo) {
+  c.fillStyle = p.logoFill || (p.logoArt ? '#ffffff' : dark ? '#0e211d' : '#ffffff'); rr(c, PAD, PAD, PLATE, PLATE, 92); c.fill(); c.restore()
+  if (logo && p.logoArt) {
+    c.save(); rr(c, PAD, PAD, PLATE, PLATE, 92); c.clip()
+    const fit = p.logoFill ? Math.min(PLATE / logo.width, PLATE / logo.height) : Math.max(PLATE / logo.width, PLATE / logo.height)
+    c.drawImage(logo, S / 2 - (logo.width * fit) / 2, S / 2 - (logo.height * fit) / 2, logo.width * fit, logo.height * fit); c.restore()
+    c.strokeStyle = 'rgba(12,26,23,.12)'; c.lineWidth = 3; rr(c, PAD + 1.5, PAD + 1.5, PLATE - 3, PLATE - 3, 90); c.stroke()
+  } else if (logo) {
+    c.strokeStyle = dark ? 'rgba(233,240,237,.2)' : 'rgba(12,26,23,.1)'; c.lineWidth = 3; rr(c, PAD + 1.5, PAD + 1.5, PLATE - 3, PLATE - 3, 90); c.stroke()
     const box = PLATE * 0.64, s = Math.min(box / logo.width, box / logo.height)
     c.drawImage(logo, S / 2 - (logo.width * s) / 2, S / 2 - (logo.height * s) / 2, logo.width * s, logo.height * s)
   } else {

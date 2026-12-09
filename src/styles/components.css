@@ -159,3 +159,8 @@
 .cta:hover .cta-chip { transform: rotate(-45deg) scale(1.08); }
 @keyframes cta-pulse { 0% { box-shadow: 0 0 0 0 rgba(244,180,0,.5), 0 18px 50px -14px rgba(244,180,0,.55); } 70%, 100% { box-shadow: 0 0 0 22px rgba(244,180,0,0), 0 18px 50px -14px rgba(244,180,0,.55); } }
 @media (prefers-reduced-motion: reduce) { .cta { animation: none; } }
+
+/* full-bleed supplied artwork: the logo image is the plate */
+.logo-tile.is-art { padding: 0; }
+.logo-tile.is-art img { object-fit: cover; }
+.logo-tile.is-art.is-mono { background: var(--bone); }
