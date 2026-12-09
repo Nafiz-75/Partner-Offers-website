@@ -1,0 +1,56 @@
+{
+ "lifestyle": {
+  "lqip": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAABQBACdASoUAA0APu1iqk2ppaQiMAgBMB2JYwC1CMgCrswhpY3IWO6UPGYAAP7Lcd5nZ20dGHrLSa+6SICuE0WveJ7AGrFOxF2+YC6FUvzGkuHC1gAAAA==",
+  "ratio": 0.6667,
+  "avg": "#716d67",
+  "title": "Bartique - Interior shot of boutique sales floor and bar.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Stevehelfrich",
+  "source": "https://commons.wikimedia.org/wiki/File%3ABartique_-_Interior_shot_of_boutique_sales_floor_and_bar.jpg"
+ },
+ "restaurant": {
+  "lqip": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAADwAwCdASoUAA0APu1iqU2ppaQiMAgBMB2JQBOmUAAzHw5bEFQav8QAAP7pQvjRryuDtMC9dcc987ztiuLGMpYRK5xP9vt5e/vx9kshybgfnSRBbTUuzkWd0tTJBFQAAAA=",
+  "ratio": 0.6653,
+  "avg": "#654b38",
+  "title": "DZ6 2644 Cozy candlelit dinner tables set for an intimate evening at a charming Thai restaurant.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "PattayaPatrol",
+  "source": "https://commons.wikimedia.org/wiki/File%3ADZ6_2644_Cozy_candlelit_dinner_tables_set_for_an_intimate_evening_at_a_charming_Thai_restaurant.jpg"
+ },
+ "automobile": {
+  "lqip": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAADQAwCdASoUAA8APu1mqk4ppaOiMAgBMB2JZQAASdwS9Oln7y6/lAAA/aD23yh7QQ7BX/yCbwZV31PmI3Giieb6UddItDs5Ox6HoWysIXrKpYSH58MnQMB5oAA=",
+  "ratio": 0.7469,
+  "avg": "#575552",
+  "title": "HK Wan Chai 56 Gloucester Road BEA Harbour View Centre shop Jaguar showroom interior white car Nov-2012.JPG",
+  "license": "CC BY-SA 3.0",
+  "artist": "Swoodchatla",
+  "source": "https://commons.wikimedia.org/wiki/File%3AHK_Wan_Chai_56_Gloucester_Road_BEA_Harbour_View_Centre_shop_Jaguar_showroom_interior_white_car_Nov-2012.JPG"
+ },
+ "hotels-resorts": {
+  "lqip": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAACwAwCdASoUAA0APu1iqU2ppaQiMAgBMB2JZACdMoMYADIxQWD1QAD3sIMgOhtXc28QQYf3hkezBhEh5E+wSKMcxi7/oA1qbtsIpGCbHnbVFQLnM2luzOK6w6oOAAAA",
+  "ratio": 0.6748,
+  "avg": "#81a3a8",
+  "title": "Main swimming pool at Paradisus by Meliá Bali.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Paradisus Bali",
+  "source": "https://commons.wikimedia.org/wiki/File%3AMain_swimming_pool_at_Paradisus_by_Meli%C3%A1_Bali.jpg"
+ },
+ "beauty-wellness": {
+  "lqip": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAABQBACdASoUAAsAPu1iqU2ppaQiMAgBMB2JaACdMoMYAEkxfRaA7K6A29oAAP7yo77QzXgqjHtqmuUJKTQAulM1PnjH99ZL37Bo/FcOT9uCTa3rqDAAAA==",
+  "ratio": 0.5625,
+  "avg": "#5e2402",
+  "title": "Spa interiors - 1.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Avilash behera",
+  "source": "https://commons.wikimedia.org/wiki/File%3ASpa_interiors_-_1.jpg"
+ },
+ "travel-ota": {
+  "lqip": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAAAwBACdASoUAA0APu1iqU2ppaOiMAgBMB2JQBOmUJdB6AAmtAumH+LnW4AA4RPFarXI+FHcmP9S0kKzBUDBxls1VGvAjP2jgDfyO7tl6l3BGt6Z2Uz0g9knbQAAAA==",
+  "ratio": 0.6642,
+  "avg": "#cebeb7",
+  "title": "A wing tip of an airplane (40118125441).jpg",
+  "license": "Public domain",
+  "artist": "U.S. Department of Agriculture",
+  "source": "https://commons.wikimedia.org/wiki/File%3AA_wing_tip_of_an_airplane_(40118125441).jpg"
+ }
+}
