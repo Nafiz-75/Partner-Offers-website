@@ -7,8 +7,8 @@ export default function Cursor() {
   useEffect(() => {
     if (!window.matchMedia('(pointer: fine)').matches) return
     document.documentElement.classList.add('has-cursor')
-    const dx = gsap.quickTo(dot.current, 'x', { duration: 0.1 }), dy = gsap.quickTo(dot.current, 'y', { duration: 0.1 })
-    const rx = gsap.quickTo(ring.current, 'x', { duration: 0.5, ease: 'power3' }), ry = gsap.quickTo(ring.current, 'y', { duration: 0.5, ease: 'power3' })
+    const dx = () => {}, dy = () => {}
+    const rx = gsap.quickTo(ring.current, 'x', { duration: 0.45, ease: 'power3' }), ry = gsap.quickTo(ring.current, 'y', { duration: 0.45, ease: 'power3' })
     const move = (e) => { dx(e.clientX); dy(e.clientY); rx(e.clientX); ry(e.clientY) }
     const over = (e) => {
       const t = e.target.closest?.('[data-cursor]')
@@ -18,13 +18,15 @@ export default function Cursor() {
     }
     const down = () => (ring.current.dataset.press = '1')
     const up = () => delete ring.current.dataset.press
+    const gl = (e) => { ring.current.dataset.state = e.detail ? 'label' : ''; label.current.textContent = e.detail ? 'Open' : '' }
+    window.addEventListener('gl:hover', gl)
     window.addEventListener('pointermove', move)
     window.addEventListener('pointerover', over)
     window.addEventListener('pointerdown', down)
     window.addEventListener('pointerup', up)
     return () => {
       document.documentElement.classList.remove('has-cursor')
-      window.removeEventListener('pointermove', move); window.removeEventListener('pointerover', over)
+      window.removeEventListener('gl:hover', gl); window.removeEventListener('pointermove', move); window.removeEventListener('pointerover', over)
       window.removeEventListener('pointerdown', down); window.removeEventListener('pointerup', up)
     }
   }, [])

@@ -37,7 +37,7 @@ export default function Curtain() {
   }, [])
 
   return (
-    <div ref={panel} className="curtain" style={{ background: s.color, color: s.ink, clipPath: HIDDEN }} aria-hidden="true">
+    <div ref={panel} className="curtain" style={{ clipPath: HIDDEN }} aria-hidden="true">
       <div ref={text} className="curtain-label" style={{ opacity: 0 }}>{s.label}</div>
     </div>
   )

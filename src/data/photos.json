@@ -1,56 +1,146 @@
 {
- "lifestyle": {
+ "lifestyle-1": {
   "lqip": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAABQBACdASoUAA0APu1iqk2ppaQiMAgBMB2JYwC1CMgCrswhpY3IWO6UPGYAAP7Lcd5nZ20dGHrLSa+6SICuE0WveJ7AGrFOxF2+YC6FUvzGkuHC1gAAAA==",
   "ratio": 0.6667,
   "avg": "#716d67",
-  "title": "Bartique - Interior shot of boutique sales floor and bar.jpg",
-  "license": "CC BY-SA 4.0",
   "artist": "Stevehelfrich",
+  "license": "CC BY-SA 4.0",
   "source": "https://commons.wikimedia.org/wiki/File%3ABartique_-_Interior_shot_of_boutique_sales_floor_and_bar.jpg"
  },
- "restaurant": {
+ "lifestyle-2": {
+  "lqip": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAAAQBACdASoUAA0APu1kqU4ppaOiMAgBMB2JZwCdACGwpkEoRLmnD7gQAAD+tfOT7OA/CiJibteI1fdjpyocVkNt2c/tNKykpA6vPxlulr9x7oGV2AA=",
+  "ratio": 0.6667,
+  "avg": "#887c71",
+  "artist": "Tony Hisgett from Birmingham, UK",
+  "license": "CC BY 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File%3ADior_Shop_(4691047759).jpg"
+ },
+ "lifestyle-3": {
+  "lqip": "data:image/webp;base64,UklGRpwAAABXRUJQVlA4IJAAAAAQBQCdASoUABsAPu1gqE2ppSOiMAgBMB2JQBgh0ABHBoPH3Zi26R2Y9oVhUQ7x7MAAAP4w1ch4VTqQTjDru61CfruOTq+zDl6Fa5PjHWqm7uKo3yM31R8BZfeAglZXvpPyik+LbAEATCxAxVLehPqD+zIz+c8Fm1MTsWbNKiZKUhyc5xBKVyGK48ar5ZjLQAA=",
+  "ratio": 1.3333,
+  "avg": "#827b69",
+  "artist": "MAISONWM 6628 LSINGAOR",
+  "license": "CC0",
+  "source": "https://commons.wikimedia.org/wiki/File%3AHK_KTD_%E8%A7%80%E5%A1%98_Kwun_Tong_%E8%A3%95%E6%B0%91%E9%87%8C%E5%95%86%E5%A0%B4_YM2_Yue_Man_Square_Lane_Shopping_Mall_shop_%E5%9E%8B%E7%9B%AE_%E7%9C%BC%E9%8F%A1%E5%BA%97_VCareOptik_Store_glasses_display_January_2026_N13P_19.jpg"
+ },
+ "restaurant-1": {
   "lqip": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAADwAwCdASoUAA0APu1iqU2ppaQiMAgBMB2JQBOmUAAzHw5bEFQav8QAAP7pQvjRryuDtMC9dcc987ztiuLGMpYRK5xP9vt5e/vx9kshybgfnSRBbTUuzkWd0tTJBFQAAAA=",
   "ratio": 0.6653,
   "avg": "#654b38",
-  "title": "DZ6 2644 Cozy candlelit dinner tables set for an intimate evening at a charming Thai restaurant.jpg",
-  "license": "CC BY-SA 4.0",
   "artist": "PattayaPatrol",
+  "license": "CC BY-SA 4.0",
   "source": "https://commons.wikimedia.org/wiki/File%3ADZ6_2644_Cozy_candlelit_dinner_tables_set_for_an_intimate_evening_at_a_charming_Thai_restaurant.jpg"
  },
- "automobile": {
+ "restaurant-2": {
+  "lqip": "data:image/webp;base64,UklGRrgAAABXRUJQVlA4IKwAAACwBQCdASoUAB4APulkpE2pJaMiMAwBIB0JYgCBAXBof2f/AS/T88bL1Zxs6EB04rJlM+1COwAA/qumQDQ/Jog8lLS8xclZvahfKpUaTtMZqlrZI0GdWfarv+Jra0hC87zYB0H12/r1WPutkbPio6I5cMEDHzPYAhd6b0QIbR742e7nPMwJmsx07LmylPmeTpnAtDx3SspBBDN2wmj2Tcg1j5EMU0iu3VLiqyQA",
+  "ratio": 1.503,
+  "avg": "#5d4a3e",
+  "artist": "Shixart1985",
+  "license": "CC BY 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File%3ARestaurant_interior_with_empty_tables_prepared_for_guests.jpg"
+ },
+ "restaurant-3": {
+  "lqip": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAABQBACdASoUAA0APu1iqU2ppaQiMAgBMB2JZACdMoAC7/t1c5WMVGx4uL0AAP6BOmGMf3REdkKmJMWyjuI1D6GoLrv+tocyiss5GI0Qx1axMOpqf8lxSwoQwPW1w2Iftr7GbS7a6IAAAA==",
+  "ratio": 0.6667,
+  "avg": "#665034",
+  "artist": "PattayaPatrol",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File%3ADZ3_1104_Stir-fried_cashew_chicken_with_onions_dried_chiles_and_crisp_greens_-_a_flavorful_Thai_favorite.jpg"
+ },
+ "automobile-1": {
   "lqip": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAADQAwCdASoUAA8APu1mqk4ppaOiMAgBMB2JZQAASdwS9Oln7y6/lAAA/aD23yh7QQ7BX/yCbwZV31PmI3Giieb6UddItDs5Ox6HoWysIXrKpYSH58MnQMB5oAA=",
   "ratio": 0.7469,
   "avg": "#575552",
-  "title": "HK Wan Chai 56 Gloucester Road BEA Harbour View Centre shop Jaguar showroom interior white car Nov-2012.JPG",
-  "license": "CC BY-SA 3.0",
   "artist": "Swoodchatla",
+  "license": "CC BY-SA 3.0",
   "source": "https://commons.wikimedia.org/wiki/File%3AHK_Wan_Chai_56_Gloucester_Road_BEA_Harbour_View_Centre_shop_Jaguar_showroom_interior_white_car_Nov-2012.JPG"
  },
- "hotels-resorts": {
+ "automobile-2": {
+  "lqip": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAACwAwCdASoUAA8APu1iqk2ppaQiMAgBMB2JaQAAPYrvURjLopHDAAD+4apJ0IZfsffGxG6ycPvSMl15PQOsAE1NMv8r49p1ExgAnwfnsmfAcOnLwAA=",
+  "ratio": 0.75,
+  "avg": "#51514e",
+  "artist": "Acabashi",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File%3A2020_Citro%C3%ABn_C3_Aircross_interior_cockpit_in_Chingford%2C_London.jpg"
+ },
+ "automobile-3": {
+  "lqip": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAADQAwCdASoUAA0APu1kqk4ppaQiMAgBMB2JZQC7ABBrYmy7ddfa3gAA/s2c0mVJR3O6SmsGf8ZTicom1a/i26U5ZF4hU1A35XxLEsJr+1taRbEgAAA=",
+  "ratio": 0.6586,
+  "avg": "#555956",
+  "artist": "Michael Coghlan",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File%3AMuseum_Showroom_8_2026.jpg"
+ },
+ "hotels-resorts-1": {
   "lqip": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAACwAwCdASoUAA0APu1iqU2ppaQiMAgBMB2JZACdMoMYADIxQWD1QAD3sIMgOhtXc28QQYf3hkezBhEh5E+wSKMcxi7/oA1qbtsIpGCbHnbVFQLnM2luzOK6w6oOAAAA",
   "ratio": 0.6748,
   "avg": "#81a3a8",
-  "title": "Main swimming pool at Paradisus by Meliá Bali.jpg",
-  "license": "CC BY-SA 4.0",
   "artist": "Paradisus Bali",
+  "license": "CC BY-SA 4.0",
   "source": "https://commons.wikimedia.org/wiki/File%3AMain_swimming_pool_at_Paradisus_by_Meli%C3%A1_Bali.jpg"
  },
- "beauty-wellness": {
-  "lqip": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAABQBACdASoUAAsAPu1iqU2ppaQiMAgBMB2JaACdMoMYAEkxfRaA7K6A29oAAP7yo77QzXgqjHtqmuUJKTQAulM1PnjH99ZL37Bo/FcOT9uCTa3rqDAAAA==",
+ "hotels-resorts-2": {
+  "lqip": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAACwAwCdASoUAA8APu1mq04ppaQiMAgBMB2JQBWAAnVGoJiqtWKRuADylpnWBRDtHezN7LH6Y3S7d3oXuswvwh2PrSn46EnWot+B3xJhZnXPDRrdKT5ZXkfGaUQAAA==",
+  "ratio": 0.75,
+  "avg": "#797371",
+  "artist": "Sharon Hahn Darlin",
+  "license": "CC BY 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File%3AGolem%2C_Qarku_i_Tiran%C3%ABs_(Tirana_County)%2C_Albania_-_Grand_Blue_Fafa_Resort%2C_7_January_2023_-_Pool_and_Palms_at_Sunset.jpg"
+ },
+ "hotels-resorts-3": {
+  "lqip": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADQAwCdASoUAA8APu1kqU2ppaQiMAgBMB2JYwCdABbZ1zvcI2uLDIAA/kx0LDLXKmS5STHLZekibD39CXzhjqjdx0lgyYgb5sG7JxuRy1iAAA==",
+  "ratio": 0.75,
+  "avg": "#6a737e",
+  "artist": "Cerevisae",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File%3ASwimming_pool_at_Sematan_Palm_Beach_Resort.jpg"
+ },
+ "beauty-wellness-1": {
+  "lqip": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAAAwBACdASoUAAsAPu1iqU2ppaOiMAgBMB2JaACdMoMYAEkrqf2M424JggAA/vKjvtDNeCqN8yF/su4uAGai+7i4r+6qfNMM1Xyo01WM5VJua2oG49wAAA==",
   "ratio": 0.5625,
   "avg": "#5e2402",
-  "title": "Spa interiors - 1.jpg",
-  "license": "CC BY-SA 3.0",
   "artist": "Avilash behera",
+  "license": "CC BY-SA 3.0",
   "source": "https://commons.wikimedia.org/wiki/File%3ASpa_interiors_-_1.jpg"
  },
- "travel-ota": {
-  "lqip": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAAAwBACdASoUAA0APu1iqU2ppaOiMAgBMB2JQBOmUJdB6AAmtAumH+LnW4AA4RPFarXI+FHcmP9S0kKzBUDBxls1VGvAjP2jgDfyO7tl6l3BGt6Z2Uz0g9knbQAAAA==",
-  "ratio": 0.6642,
-  "avg": "#cebeb7",
-  "title": "A wing tip of an airplane (40118125441).jpg",
-  "license": "Public domain",
+ "beauty-wellness-2": {
+  "lqip": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAADwAwCdASoUABEAPuFeqk2opSQiMAwBEBwJQBOmUABVtdB7CwbCBKyAAPKItGshg71VEwSbshA2nzDsilosTiqFF2QNLBhogxoxE5lWxMO3f/MFPJkSNAjetqbpKmTTExE2XYOo+9cKAAAA",
+  "ratio": 0.8641,
+  "avg": "#a0937c",
+  "artist": "Paradisus Bali",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File%3AYHI_Spa_treatment_room_at_Paradisus_by_Meli%C3%A1_Bali.jpg"
+ },
+ "beauty-wellness-3": {
+  "lqip": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAAAQBACdASoUAA0APu1kqU2ppaOiMAgBMB2JZgCdMoR4GB3cbjDRLVccAAD9lIi0mD0xvNqm2ytyhTJ2r3+v7SLaJH1hHt2+IPK9e3g8RiGxwxkCNGjoiy7sK/zwJtm47uQAAA==",
+  "ratio": 0.6672,
+  "avg": "#947358",
+  "artist": "Park Weggis (Nutzungsrechteinhaber)",
+  "license": "CC BY-SA 3.0 de",
+  "source": "https://commons.wikimedia.org/wiki/File%3A11_Private_SPA_Cottage.jpg"
+ },
+ "travel-ota-1": {
+  "lqip": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAAAwBACdASoUAA0APu1kqU2ppaQiMAgBMB2JQBOmUI4E0ABeUPt8y3gF6QAA4RPFarXI+FHcmP9S0kKzBTQbJEgBApjAN5ygiT31I7Dyul0Ge9HA40wNUi2EYAA=",
+  "ratio": 0.6641,
+  "avg": "#ccbcb4",
   "artist": "U.S. Department of Agriculture",
+  "license": "Public domain",
   "source": "https://commons.wikimedia.org/wiki/File%3AA_wing_tip_of_an_airplane_(40118125441).jpg"
+ },
+ "travel-ota-2": {
+  "lqip": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAAAQBACdASoUAA8APu1kqU2ppaQiMAgBMB2JYgCdMoACsJu6bct5Dp7kAAD5zNEucMoeN0Da+HNWL4aY2Pw8veMW2AhBOYJ58zqmiPoAtSMKZBAIAAA=",
+  "ratio": 0.75,
+  "avg": "#6a88aa",
+  "artist": "Benoît Prieur",
+  "license": "CC0",
+  "source": "https://commons.wikimedia.org/wiki/File%3ASky_from_United_airliner_(Orlando_-_NYC)_May_2023.JPG"
+ },
+ "travel-ota-3": {
+  "lqip": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAAAwBACdASoUAA8APu1iqU2ppaOiMAgBMB2JaACdMoMh1EmRoalycs5BrqgA/njiGxRThJN3oAIkKq45+YehyhMM5N6CBsiUx6ePj4saFs8DGzK+5mc9eCBXW8+ksQ9VNwAAAA==",
+  "ratio": 0.75,
+  "avg": "#5c81b6",
+  "artist": "Benoît Prieur",
+  "license": "CC0",
+  "source": "https://commons.wikimedia.org/wiki/File%3ASky_from_United_airliner_(Orlando_-_NYC)_May_2023_(2).jpg"
  }
 }

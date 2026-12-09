@@ -14,7 +14,7 @@ export default function Photo({ slug, sizes = '100vw', eager = false, className 
       <img
         ref={img} src={`${b}-1600.webp`} srcSet={`${b}-800.webp 800w, ${b}-1600.webp 1600w`} sizes={sizes}
         width={1600} height={Math.round(1600 * p.ratio)} alt={alt}
-        loading={eager ? 'eager' : 'lazy'} fetchPriority={eager ? 'high' : 'auto'} decoding="async"
+        loading={eager ? 'eager' : 'lazy'} fetchpriority={eager ? 'high' : 'auto'} decoding="async"
         onLoad={() => setOk(true)} draggable="false"
       />
     </picture>

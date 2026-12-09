@@ -1,9 +1,6 @@
 // Source of truth: "Partner Offers – Revision Brief" (PDF) + partner links (DOCX).
 // Nothing here is invented: where the brief gives no percentage, the offer says so.
 
-import photos from './photos.json'
-export const photoCredit = (slug) => photos[slug]
-
 const ALL = 'Applicable to all customers.'
 
 export const categories = [
@@ -11,7 +8,7 @@ export const categories = [
     slug: 'lifestyle',
     n: '01',
     name: 'Lifestyle',
-    short: 'Wear it, wear it well.',
+    short: 'Wardrobe & eyewear',
     blurb: 'Clothing, accessories and eyewear from four partners, with one rule they share: every offer is open to all customers.',
     bg: '#FF6B4A', fg: '#17130F', soft: '#FFC9BC', deep: '#C73E22',
     note: null,
@@ -20,7 +17,7 @@ export const categories = [
     slug: 'restaurant',
     n: '02',
     name: 'Restaurant',
-    short: 'Pull up a chair.',
+    short: 'Tables worth booking',
     blurb: 'Three tables to book, including a brand-new 12% off the total bill.',
     bg: '#F4B73F', fg: '#17130F', soft: '#FBE2A6', deep: '#B97F0B',
     note: null,
@@ -29,7 +26,7 @@ export const categories = [
     slug: 'automobile',
     n: '03',
     name: 'Automobile',
-    short: 'Keys in hand.',
+    short: 'Showroom & drive',
     blurb: 'Apex Automobiles joins the line-up. Added to, and retained in, the partner list.',
     bg: '#2F4BFF', fg: '#FFF7E8', soft: '#B9C3FF', deep: '#1A2EC2',
     note: null,
@@ -38,7 +35,7 @@ export const categories = [
     slug: 'hotels-resorts',
     n: '04',
     name: 'Hotels & Resorts',
-    short: 'Stay a little longer.',
+    short: 'Stay a little longer',
     blurb: 'Room rates, banquets, spas and conference halls, with discounts that climb as high as 55%.',
     bg: '#1F5A45', fg: '#FFF7E8', soft: '#A9D3C1', deep: '#103B2C',
     note: null,
@@ -47,7 +44,7 @@ export const categories = [
     slug: 'beauty-wellness',
     n: '05',
     name: 'Beauty & Wellness',
-    short: 'Take a breath.',
+    short: 'Rest & restore',
     blurb: 'Two partners keep their existing offers: up to 50% on wellness and 25% on skin, hair and laser care.',
     bg: '#F2A7B8', fg: '#17130F', soft: '#FADBE2', deep: '#B95C73',
     note: null,
@@ -56,7 +53,7 @@ export const categories = [
     slug: 'travel-ota',
     n: '06',
     name: 'Travel & OTA',
-    short: 'Window seat, please.',
+    short: 'Fly, pay over time',
     blurb: 'Two airlines, InstaBuy offers retained, and instalments stretched to a maximum of 12 months.',
     bg: '#7CC6E8', fg: '#17130F', soft: '#CDEBF7', deep: '#2F86AE',
     note: 'The maximum instalment tenure is up to 12 months for the applicable partners in this category.',

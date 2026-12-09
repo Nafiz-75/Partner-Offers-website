@@ -5,7 +5,7 @@ export default function NotFound() {
   return (
     <main className="notfound">
       <Container>
-        <p className="cat-script">Hmm.</p>
+        <p className="eyebrow">404</p>
         <h1 className="section-title">That page wandered off.</h1>
         <TransitionLink to="/" label="Partner Offers" className="btn">Back to the start <span aria-hidden="true">→</span></TransitionLink>
       </Container>
