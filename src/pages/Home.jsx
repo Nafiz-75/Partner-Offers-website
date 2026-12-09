@@ -33,13 +33,17 @@ export default function Home() {
     <main>
       <Hero />
       <Marquee speed={60} className="offer-strip">
-        {live.map((p) => (
-          <span key={p.slug} className="chip-offer">
-            <LogoTile partner={p} cat={bySlug(p.category)} size="sm" />
-            <span className="co-text"><b>{p.name}</b><small>{p.teaser}</small></span>
-            <span className="co-pct">{/(\d+%)/.exec(p.teaser)[1]}</span>
-          </span>
-        ))}
+        {live.map((p) => {
+          const pct = /(\d+%)/.exec(p.teaser)[1]
+          return (
+            <TransitionLink key={p.slug} to={`/c/${p.category}/${p.slug}`} label={p.name} className="chip-offer" data-cursor="View offers">
+              <span className="co-stub"><b>{pct}</b><i>OFF</i></span>
+              <LogoTile partner={p} cat={bySlug(p.category)} size="md" />
+              <span className="co-text"><b>{p.name}</b><small>{p.teaser}</small><em>{bySlug(p.category).name}</em></span>
+              <span className="co-go" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" /></svg></span>
+            </TransitionLink>
+          )
+        })}
       </Marquee>
       <section className="orbit" aria-label="Partners">
         <Container className="scar-grid">

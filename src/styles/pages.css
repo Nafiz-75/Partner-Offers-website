@@ -163,7 +163,7 @@
 .hc-name { font-size: .88rem; font-weight: 600; line-height: 1.15; }
 
 .offer-strip { padding: 26px 0; background: var(--bg-2); border: 0; }
-.chip-offer { display: inline-flex; align-items: center; gap: 14px; margin-right: 18px; padding: 10px 12px 10px 10px; border-radius: 22px; background: var(--panel); border: 1px solid var(--line); white-space: nowrap; }
+.chip-offer-old { display: inline-flex; background: var(--panel); border: 1px solid var(--line); white-space: nowrap; }
 .co-text { display: flex; flex-direction: column; line-height: 1.2; color: var(--text); } .co-text b { font-weight: 600; font-size: .95rem; } .co-text small { color: var(--muted); font-size: .78rem; }
 .co-pct { font-weight: 700; font-size: 1.15rem; background: var(--accent); color: var(--ink); padding: 8px 14px; border-radius: 99px; }
 
@@ -276,3 +276,19 @@
 .scar-caption b { font-weight: 600; } .scar-caption span { font-size: .8rem; color: #8ea9a1; }
 .scar-static { padding: 30px 0; }
 @media (max-width: 900px) { .scar-grid { grid-template-columns: 1fr; } .scar-gl { height: 560px; } .scar-copy { align-items: center; text-align: center; } .scar-copy .orbit-stats { justify-content: center; } }
+
+/* offer ticket strip: clickable coupons */
+.offer-strip { padding: 34px 0 40px; }
+.chip-offer { position: relative; display: inline-flex; align-items: stretch; gap: 0; margin-right: 24px; padding: 0 18px 0 0; border-radius: 26px; background: var(--panel); border: 1px solid var(--line); white-space: nowrap; overflow: hidden; color: var(--text); transition: transform .5s var(--ease), border-color .4s, box-shadow .5s; }
+.chip-offer:hover, .chip-offer:focus-visible { transform: translateY(-6px); border-color: var(--accent); box-shadow: 0 26px 50px -26px rgba(0,0,0,.65); }
+.co-stub { position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; min-width: 108px; padding: 14px 12px; margin-right: 18px; background: var(--accent); color: var(--ink); border-right: 2px dashed rgba(12,26,23,.35); }
+.co-stub::before, .co-stub::after { content: ''; position: absolute; right: -11px; width: 20px; height: 20px; border-radius: 50%; background: var(--bg-2); }
+.co-stub::before { top: -11px; } .co-stub::after { bottom: -11px; }
+.co-stub b { font-size: 1.9rem; font-weight: 700; letter-spacing: -.04em; line-height: 1; } .co-stub i { font-style: normal; font-size: .62rem; font-weight: 700; letter-spacing: .3em; margin-top: 4px; }
+.chip-offer .logo-tile { align-self: center; margin-right: 16px; }
+.co-text { align-self: center; display: flex; flex-direction: column; gap: 2px; line-height: 1.25; padding-right: 22px; }
+.co-text b { font-weight: 600; font-size: 1.05rem; } .co-text small { color: var(--muted); font-size: .85rem; }
+.co-text em { font-style: normal; font-size: .66rem; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: var(--accent-text); margin-top: 4px; }
+.co-go { align-self: center; width: 42px; height: 42px; border-radius: 50%; display: grid; place-items: center; background: var(--accent); color: var(--ink); transition: transform .6s var(--ease); }
+.co-go svg { width: 18px; height: 18px; }
+.chip-offer:hover .co-go { transform: rotate(-45deg) scale(1.1); }
