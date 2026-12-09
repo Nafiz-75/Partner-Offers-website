@@ -9,6 +9,10 @@
   --muted: #8ea9a1;
   --accent: #f4b400;
   --line: rgba(233,240,237, .14);
+  --accent-text: #f4b400;
+  --deep: #0c1a17;
+  --btn-fill: #ffffff;
+  --btn-on: #0c1a17;
   --line-dark: rgba(12,26,23, .16);
 
   --header-h: 76px;
@@ -48,14 +52,14 @@ button { font: inherit; color: inherit; cursor: pointer; border: 0; background: 
   font-family: var(--serif); font-weight: 300; line-height: .98; letter-spacing: -.012em;
 }
 .section-title { font-size: clamp(2.8rem, 6.6vw, 5.8rem); text-wrap: balance; }
-.eyebrow { font-size: .72rem; font-weight: 600; letter-spacing: .26em; text-transform: uppercase; color: var(--accent); }
+.eyebrow { font-size: .72rem; font-weight: 600; letter-spacing: .26em; text-transform: uppercase; color: var(--accent-text); }
 
 /* SplitText masks */
 .split { display: block; }
 .st-w { display: inline-block; white-space: nowrap; }
 .st-m { display: inline-block; overflow: hidden; vertical-align: top; padding: .06em .05em .14em; margin: -.06em -.05em -.14em; }
 .st-i { display: inline-block; will-change: transform; transform-origin: 0 100%; }
-.st-w.em { font-style: italic; color: var(--accent); font-weight: 300; }
+.st-w.em { font-style: italic; color: var(--accent-text); font-weight: 300; }
 
 /* Cursor: native pointer stays; a soft ring trails it */
 .cursor-dot { display: none; }

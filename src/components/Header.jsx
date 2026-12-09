@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import { AnimatePresence, m as motion } from 'motion/react'
 import { useLocation } from 'react-router-dom'
+import ThemeToggle from './ThemeToggle'
 import TransitionLink from './TransitionLink'
 import Photo from './Photo'
 import { categories, partnersOf, countLabel } from '../data/partners'
@@ -32,6 +33,7 @@ export default function Header() {
           <Spark /><span>Partner<em>Offers</em></span>
         </TransitionLink>
         {here && <span className="header-here">{here.name}</span>}
+        <ThemeToggle />
         <button className="menu-btn" aria-expanded={open} aria-controls="menu" onClick={() => setOpen((o) => !o)}>
           <span className="menu-lines" aria-hidden="true"><i /><i /></span>
           <span>{open ? 'Close' : 'Menu'}</span>
