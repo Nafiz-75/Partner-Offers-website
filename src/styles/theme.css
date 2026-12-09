@@ -37,15 +37,12 @@
 /* Hero in light: bright field, photographs float on it */
 [data-theme="light"] .hero { background: radial-gradient(120% 90% at 50% 30%, #ffffff 0%, var(--bg) 68%); }
 [data-theme="light"] .hero::after { background: radial-gradient(46% 36% at 50% 46%, rgba(244,246,243,.82) 0%, rgba(244,246,243,0) 100%), linear-gradient(180deg, rgba(244,246,243,.5) 0%, rgba(244,246,243,0) 14%, rgba(244,246,243,0) 80%, var(--bg) 100%); }
-[data-theme="light"] .hero::before { background: radial-gradient(closest-side, rgba(244,180,0,.2), transparent); }
+[data-theme="light"] .hero::before, [data-theme="light"] .orbit-gl::before { display: none; }
 [data-theme="light"] .hero-sub { color: var(--muted); }
 [data-theme="light"] .hero-fallback { opacity: .8; }
 
-/* Amber is too pale for words on a light page: use a marker instead */
-[data-theme="light"] .st-w.em, [data-theme="light"] .section-title em, [data-theme="light"] .more-title em {
-  color: var(--ink); font-style: normal; font-weight: 600;
-  background: linear-gradient(transparent 56%, #f4b400 56%, #f4b400 92%, transparent 92%); padding: 0 .06em; border-radius: 3px;
-}
+/* Light mode: emphasised words are simply heavier, no marker lines */
+[data-theme="light"] .st-w.em, [data-theme="light"] .section-title em, [data-theme="light"] .more-title em { color: var(--ink); font-style: normal; font-weight: 600; background: none; }
 [data-theme="light"] :is(.cat-hero, .partner-hero, .menu, .footer, .curtain, .deck-card) :is(.st-w.em, em) { background: none; color: #f4b400; }
 
 /* Cursor ring */
@@ -58,7 +55,6 @@
 [data-theme="light"] .ribbon-row figure { border-color: rgba(12, 26, 23, .12); box-shadow: 0 20px 40px -26px rgba(12, 26, 23, .5); }
 [data-theme="light"] .offer-strip { background: var(--bg-2); border-bottom: 1px solid var(--line); }
 [data-theme="light"] .pcard, [data-theme="light"] .coupon { box-shadow: 0 30px 60px -34px rgba(12, 43, 36, .65); }
-[data-theme="light"] .orbit-gl::before { background: radial-gradient(closest-side, rgba(244,180,0,.2), transparent); }
 [data-theme="light"] body::after { opacity: .04; }
 [data-theme="light"] .note { background: #fff; }
 [data-theme="light"] .tag { color: var(--text); border-color: var(--line); }
@@ -70,3 +66,9 @@ html { transition: background-color .4s; }
 [data-theme="light"] :is(.pcard, .coupon, .chip-offer, .stat, .deck-card, .next-card, .menu, .footer, .cat-hero, .partner-hero, .orbit-stats .stat) { color: var(--text); }
 [data-theme="light"] .hero-cats a { background: rgba(12, 43, 36, .95); color: #e9f0ed; --text: #e9f0ed; }
 [data-theme="light"] .hero-cats a:hover { background: #0c2b24; }
+
+/* Light mode: no warm halos, only neutral shadows */
+[data-theme="light"] .cta { animation: none; box-shadow: 0 16px 34px -16px rgba(12, 26, 23, .5); }
+[data-theme="light"] .deal { box-shadow: 0 10px 24px -10px rgba(12, 26, 23, .45); }
+[data-theme="light"] .pcard:hover, [data-theme="light"] .coupon:hover { box-shadow: 0 34px 70px -30px rgba(12, 43, 36, .75); }
+[data-theme="light"] .hero { background: var(--bg); }
