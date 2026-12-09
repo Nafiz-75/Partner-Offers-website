@@ -78,3 +78,8 @@ html { transition: background-color .4s; }
 .cta { animation: none; box-shadow: 0 16px 34px -16px rgba(0, 0, 0, .5); }
 .deal { box-shadow: 0 10px 24px -10px rgba(0, 0, 0, .5); }
 .pgrid .pcard:hover, .pcard:hover, .coupon:hover { box-shadow: 0 34px 70px -30px rgba(0, 0, 0, .7); }
+
+/* White pill, black text, in every mode and state */
+.btn.btn-white, .btn.btn-white:hover, .btn.btn-white:focus-visible { background: #ffffff; color: #000000; border-color: #ffffff; }
+.btn.btn-white::before { background: #ffffff; }
+.btn.btn-white:hover { box-shadow: 0 14px 28px -14px rgba(0, 0, 0, .55); }

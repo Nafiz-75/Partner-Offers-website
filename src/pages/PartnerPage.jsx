@@ -52,7 +52,7 @@ export default function PartnerPage() {
             {p.url && (
               <Reveal delay={0.65}>
                 <Magnetic>
-                  <a className="btn" href={p.url} target="_blank" rel="noreferrer noopener" data-cursor="Visit">Visit website <span aria-hidden="true">↗</span></a>
+                  <a className="btn btn-white" href={p.url} target="_blank" rel="noreferrer noopener" data-cursor="Visit">Visit website <span aria-hidden="true">↗</span></a>
                 </Magnetic>
               </Reveal>
             )}
