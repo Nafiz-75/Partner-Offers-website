@@ -11,7 +11,7 @@ export default function ThemeToggle() {
     const next = get() === 'light' ? 'dark' : 'light'
     const apply = () => {
       document.documentElement.dataset.theme = next
-      try { localStorage.setItem('po-theme', next) } catch {}
+      try { sessionStorage.setItem('po-theme', next) } catch {}
       setTheme(next)
     }
     if (!document.startViewTransition || reduced()) return apply()
