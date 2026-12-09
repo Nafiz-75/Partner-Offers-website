@@ -1,6 +1,6 @@
 import Hero from '../components/Hero'
 import Container from '../components/Container'
-import OrbitScene from '../components/OrbitScene'
+import SCarousel from '../components/SCarousel'
 import Counter from '../components/Counter'
 import Reveal from '../components/Reveal'
 import Marquee from '../components/Marquee'
@@ -42,19 +42,19 @@ export default function Home() {
         ))}
       </Marquee>
       <section className="orbit" aria-label="Partners">
-        <Container className="orbit-head">
-          <p className="eyebrow">{stats.partners} partners</p>
-          <SplitText as="h2" className="section-title" mode="words" trigger="scroll" text="Twenty partners. One *simple* promise." />
-          <p className="orbit-sub">Every offer is open to every customer. Drag the ring to spin it, then tap a card to see what it offers.</p>
-        </Container>
-        <OrbitScene />
-        <Container>
-          <div className="orbit-stats">
-            <Stat i={0} icon="grid" label="categories"><Counter to={stats.categories} /></Stat>
-            <Stat i={1} icon="people" label="partners"><Counter to={stats.partners} /></Stat>
-            <Stat i={2} icon="percent" label="top discount"><Counter to={stats.maxDiscount} suffix="%" /></Stat>
-            <Stat i={3} icon="calendar" label="months to pay, at most"><Counter to={stats.maxTenure} /></Stat>
+        <Container className="scar-grid">
+          <div className="scar-copy">
+            <p className="eyebrow">{stats.partners} partners</p>
+            <SplitText as="h2" className="section-title" mode="words" trigger="scroll" text="Twenty partners. One *simple* promise." />
+            <p className="orbit-sub">Every offer is open to every customer. Drag the path or let it flow, then tap a logo to see what it offers.</p>
+            <div className="orbit-stats">
+              <Stat i={0} icon="grid" label="categories"><Counter to={stats.categories} /></Stat>
+              <Stat i={1} icon="people" label="partners"><Counter to={stats.partners} /></Stat>
+              <Stat i={2} icon="percent" label="top discount"><Counter to={stats.maxDiscount} suffix="%" /></Stat>
+              <Stat i={3} icon="calendar" label="months to pay, at most"><Counter to={stats.maxTenure} /></Stat>
+            </div>
           </div>
+          <SCarousel />
         </Container>
       </section>
       <PhotoRibbon />
