@@ -4,17 +4,26 @@ import ScrollWords from '../components/ScrollWords'
 import Counter from '../components/Counter'
 import Reveal from '../components/Reveal'
 import Marquee from '../components/Marquee'
-import PhotoRibbon from '../components/PhotoRibbon'
 import CategoryDeck from '../components/CategoryDeck'
+import PhotoRibbon from '../components/PhotoRibbon'
 import SplitText from '../components/SplitText'
 import Magnetic from '../components/Magnetic'
+import LogoTile from '../components/LogoTile'
 import TransitionLink from '../components/TransitionLink'
-import { categories, partners, stats } from '../data/partners'
+import { categories, partners, stats, bySlug } from '../data/partners'
 
-const STATEMENT = 'Six categories, every one a doorway. Behind them wait real offers: a better room rate, 12% off the bill, a flight you can pay for over twelve months. Open a card and it is all laid out plainly, for every customer.'
+const STATEMENT = 'Six worlds. Twenty partners. One simple promise: every offer is open to every customer.'
 
-const Stat = ({ children, label, i }) => (
+const Icon = ({ d }) => <svg viewBox="0 0 24 24" aria-hidden="true"><path d={d} fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" /></svg>
+const ICONS = {
+  grid: 'M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z',
+  people: 'M16 20v-1.5a3.5 3.5 0 0 0-3.5-3.5h-5A3.5 3.5 0 0 0 4 18.5V20M10 11a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7zM20 20v-1.5a3.5 3.5 0 0 0-2.6-3.4M15.5 4.2a3.5 3.5 0 0 1 0 6.6',
+  percent: 'M19 5 5 19M7.5 9a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3zM16.5 18a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3z',
+  calendar: 'M4 7a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2zM4 10h16M8 3v4M16 3v4',
+}
+const Stat = ({ children, label, icon, i }) => (
   <Reveal className="stat" delay={i * 0.1}>
+    <span className="stat-icon"><Icon d={ICONS[icon]} /></span>
     <span className="stat-n">{children}</span>
     <span className="stat-l">{label}</span>
   </Reveal>
@@ -25,18 +34,26 @@ export default function Home() {
   return (
     <main>
       <Hero />
-      <Marquee speed={70} className="offer-strip">
-        {live.map((p) => <span key={p.slug} className="tk"><b>{p.name}</b> {p.teaser}<i aria-hidden="true">◆</i></span>)}
+      <Marquee speed={60} className="offer-strip">
+        {live.map((p) => (
+          <span key={p.slug} className="chip-offer">
+            <LogoTile partner={p} cat={bySlug(p.category)} size="sm" />
+            <span className="co-text"><b>{p.name}</b><small>{p.teaser}</small></span>
+            <span className="co-pct">{/(\d+%)/.exec(p.teaser)[1]}</span>
+          </span>
+        ))}
       </Marquee>
-      <section className="statement light">
+      <section className="statement">
         <Container><ScrollWords text={STATEMENT} /></Container>
       </section>
-      <section className="stats light" aria-label="At a glance">
-        <Container className="stats-grid">
-          <Stat i={0} label="categories to explore"><Counter to={stats.categories} /></Stat>
-          <Stat i={1} label="partners on the list"><Counter to={stats.partners} /></Stat>
-          <Stat i={2} label="the highest discount, at Green Valley Resort"><Counter to={stats.maxDiscount} suffix="%" /></Stat>
-          <Stat i={3} label="months, the longest instalment tenure"><Counter to={stats.maxTenure} /></Stat>
+      <section className="stats" aria-label="At a glance">
+        <Container>
+          <div className="stats-panel">
+            <Stat i={0} icon="grid" label="categories"><Counter to={stats.categories} /></Stat>
+            <Stat i={1} icon="people" label="partners"><Counter to={stats.partners} /></Stat>
+            <Stat i={2} icon="percent" label="top discount"><Counter to={stats.maxDiscount} suffix="%" /></Stat>
+            <Stat i={3} icon="calendar" label="months to pay, at most"><Counter to={stats.maxTenure} /></Stat>
+          </div>
         </Container>
       </section>
       <PhotoRibbon />

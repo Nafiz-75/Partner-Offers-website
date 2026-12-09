@@ -8,6 +8,7 @@ import OfferRow, { offerListVariants } from '../components/OfferRow'
 import PartnerCard from '../components/PartnerCard'
 import TransitionLink from '../components/TransitionLink'
 import Magnetic from '../components/Magnetic'
+import NextCard from '../components/NextCard'
 import Reveal from '../components/Reveal'
 import NotFound from './NotFound'
 import { bySlug, partnersOf, partnerOf } from '../data/partners'
@@ -68,7 +69,7 @@ export default function PartnerPage() {
             <SplitText as="h2" className="section-title" mode="words" trigger="scroll" text={p.offers.length > 1 ? `${p.offers.length} *offers* in detail` : 'The *offer* in detail'} />
           </div>
           <motion.ul className="offers-list" variants={offerListVariants} initial="hidden" whileInView="show" viewport={{ once: true, amount: 0.12 }}>
-            {p.offers.map((o, i) => <OfferRow key={o.title + i} offer={o} />)}
+            {p.offers.map((o, i) => <OfferRow key={o.title + i} offer={o} partner={p} cat={cat} />)}
           </motion.ul>
           {cat.note && <Reveal className="note"><span className="note-tag">Also</span><p>{cat.note}</p></Reveal>}
           <Reveal className="fine"><p>Offers are available to all customers. Please confirm percentages, descriptions and validity dates with the partner before booking.</p></Reveal>
@@ -86,11 +87,7 @@ export default function PartnerPage() {
         </section>
       )}
 
-      {next !== p && (
-        <TransitionLink to={`/c/${cat.slug}/${next.slug}`} label={next.name} className="next-cat" data-cursor="Next">
-          <div className="next-solo"><span>Next partner</span><strong>{next.name} <b aria-hidden="true">→</b></strong></div>
-        </TransitionLink>
-      )}
+      {next !== p && <NextCard to={`/c/${cat.slug}/${next.slug}`} label={next.name} eyebrow="Next partner" title={next.name} photo={photoFor(cat.slug, list.indexOf(next))} />}
     </main>
   )
 }

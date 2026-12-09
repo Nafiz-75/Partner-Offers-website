@@ -11,8 +11,8 @@ import { photoFor, photoMeta } from '../data/photos'
 const SPOTS = [
   [-5.7, 1.9, -1.0, 0.30, 3.0], [5.6, 2.3, -2.4, -0.32, 2.8], [-6.9, -1.9, -3.4, 0.38, 2.6],
   [6.3, -1.7, -0.6, -0.26, 3.1], [-2.9, -3.4, -5.4, 0.12, 2.4], [3.3, -3.2, -4.4, -0.16, 2.5],
-  [-3.5, 3.5, -6.6, 0.16, 2.2], [2.7, 3.7, -7.6, -0.12, 2.3], [-9.2, 0.2, -6.2, 0.5, 2.6],
-  [9.4, 0.5, -6.8, -0.5, 2.7], [0.1, -4.5, -9.6, 0, 2.6], [0.2, 4.3, -10.6, 0, 2.8],
+  [-4.7, 3.7, -6.6, 0.16, 2.2], [4.5, 3.9, -7.6, -0.12, 2.3], [-9.2, 0.2, -6.2, 0.5, 2.6],
+  [9.4, 0.5, -6.8, -0.5, 2.7], [0.1, -4.5, -9.6, 0, 2.6], [-1.6, 5.4, -10.6, 0, 2.8],
 ]
 
 const VERT = /* glsl */`
@@ -31,14 +31,11 @@ const FRAG = /* glsl */`
 uniform sampler2D uTex; uniform float uHover; uniform float uReveal; uniform float uAspect; uniform vec3 uBg;
 varying vec2 vUv; varying float vDepth;
 void main(){
-  vec2 uv = (vUv - .5) / (1. + uHover * .05) + .5;
-  float sh = uHover * .0035;
+  vec2 uv = (vUv - .5) / (1. + uHover * .035) + .5;
+  float sh = uHover * .0016;
   vec3 col = vec3(texture2D(uTex, uv + vec2(sh, 0.)).r, texture2D(uTex, uv).g, texture2D(uTex, uv - vec2(sh, 0.)).b);
-  float l = dot(col, vec3(.299, .587, .114));
-  col = mix(col, vec3(l), .16);
-  col *= mix(.58, 1., uHover);
-  vec2 q = vUv - .5; col *= 1. - dot(q, q) * .9;
-  col = mix(col, uBg, smoothstep(11., 24., vDepth) * .9);
+  col *= 1. + uHover * .06;
+  col = mix(col, uBg, smoothstep(22., 34., vDepth) * .35);
   vec2 p = (vUv - .5) * vec2(uAspect, 1.); vec2 b = vec2(uAspect, 1.) * .5 - .03;
   float d = length(max(abs(p) - b, 0.)) - .03;
   float a = (1. - smoothstep(-.002, .004, d)) * uReveal;
@@ -60,7 +57,7 @@ export default function HeroScene({ onFail }) {
       let renderer
       try { renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true, powerPreference: 'high-performance' }) } catch { onFail?.(); return }
       const el = host.current
-      renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 1.75))
+      renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2))
       renderer.setClearColor(0x000000, 0)
       el.appendChild(renderer.domElement)
 
@@ -84,9 +81,9 @@ export default function HeroScene({ onFail }) {
         mesh.scale.set(w, h, 1); mesh.rotation.y = s[3]
         mesh.userData = { i, slug: cat.slug, name: cat.name, spot: s, w, h, phase: i * 1.7, baseX: s[0], baseY: s[1] }
         group.add(mesh); meshes.push(mesh)
-        loader.load(`${base}img/${id}-800.webp`, (tex) => {
+        loader.load(`${base}img/${id}-1600.webp`, (tex) => {
           if (dead) { tex.dispose(); return }
-          tex.colorSpace = THREE.SRGBColorSpace; tex.anisotropy = 4; textures.push(tex)
+          tex.colorSpace = THREE.SRGBColorSpace; tex.anisotropy = renderer.capabilities.getMaxAnisotropy(); tex.generateMipmaps = true; tex.minFilter = THREE.LinearMipmapLinearFilter; textures.push(tex)
           mat.uniforms.uTex.value = tex
           gsap.to(mat.uniforms.uReveal, { value: 1, duration: 1.8, ease: 'power2.out', delay: i * 0.12 })
           if (!liveSent) { liveSent = true; setLive(true) }
@@ -97,8 +94,8 @@ export default function HeroScene({ onFail }) {
         const w = el.clientWidth, h = el.clientHeight
         renderer.setSize(w, h); camera.aspect = w / h; narrow = w / h < 0.95
         camera.position.z = narrow ? 15 : 11; camera.updateProjectionMatrix()
-        const sx = narrow ? 0.45 : 1
-        meshes.forEach((m) => { m.userData.baseX = m.userData.spot[0] * sx; m.scale.set(m.userData.w * (narrow ? 0.78 : 1), m.userData.h * (narrow ? 0.78 : 1), 1) })
+        const sx = narrow ? 0.5 : 1, sy = narrow ? 1.12 : 1
+        meshes.forEach((m) => { m.userData.baseX = m.userData.spot[0] * sx; m.userData.baseY = m.userData.spot[1] * sy; m.scale.set(m.userData.w * (narrow ? 0.6 : 1), m.userData.h * (narrow ? 0.6 : 1), 1) })
       }
       layout()
       const ro = new ResizeObserver(layout); ro.observe(el)

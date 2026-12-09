@@ -43,11 +43,11 @@ export default function Hero() {
         </motion.div>
       </div>
 
-      <motion.nav className="hero-index" aria-label="Categories" initial={{ opacity: 0 }} animate={ready ? { opacity: 1 } : {}} transition={{ delay: 1.3, duration: 1.2 }}>
+      <motion.nav className="hero-cats" aria-label="Categories" initial={{ opacity: 0 }} animate={ready ? { opacity: 1 } : {}} transition={{ delay: 1.3, duration: 1.2 }}>
         {categories.map((c) => (
           <TransitionLink key={c.slug} to={`/c/${c.slug}`} label={c.name}
             onPointerEnter={() => focusCat(c.slug)} onPointerLeave={() => focusCat(null)} onFocus={() => focusCat(c.slug)} onBlur={() => focusCat(null)}>
-            <small>{c.n}</small><span>{c.name}</span>
+            <span className="hc-thumb"><Photo slug={photoFor(c.slug, 0)} sizes="64px" alt="" /></span><span className="hc-name">{c.name}</span>
           </TransitionLink>
         ))}
       </motion.nav>

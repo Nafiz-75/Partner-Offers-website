@@ -12,8 +12,8 @@ export default function LogoTile({ partner, cat, size = 'md', className = '' }) 
         : (
           <span className="mono" role="img" aria-label={`${partner.name} monogram`}>
             <svg viewBox="0 0 100 100" aria-hidden="true">
-              <circle cx="50" cy="50" r="46" fill="none" stroke="#7cf0cb" strokeWidth="1" strokeDasharray="1 5" strokeLinecap="round" className="mono-ring" />
-              <circle cx="50" cy="50" r="38" fill="none" stroke="#7cf0cb" strokeOpacity=".4" strokeWidth=".8" />
+              <circle cx="50" cy="50" r="46" fill="none" stroke="#f4b400" strokeWidth="1" strokeDasharray="1 5" strokeLinecap="round" className="mono-ring" />
+              <circle cx="50" cy="50" r="38" fill="none" stroke="#f4b400" strokeOpacity=".4" strokeWidth=".8" />
             </svg>
             <i>{initials(partner.name)}</i>
           </span>

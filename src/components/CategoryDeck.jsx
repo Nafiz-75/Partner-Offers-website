@@ -15,7 +15,7 @@ function DeckCard({ cat, i }) {
   const sx = useSpring(px, { stiffness: 80, damping: 20 }), sy = useSpring(py, { stiffness: 80, damping: 20 })
   const rx = useTransform(sy, [0, 1], [2.5, -2.5]), ry = useTransform(sx, [0, 1], [-3.5, 3.5])
   const gx = useTransform(sx, (v) => v * 100), gy = useTransform(sy, (v) => v * 100)
-  const glare = useMotionTemplate`radial-gradient(520px circle at ${gx}% ${gy}%, rgba(190,255,235, .2), transparent 62%)`
+  const glare = useMotionTemplate`radial-gradient(520px circle at ${gx}% ${gy}%, rgba(255,236,170, .2), transparent 62%)`
   const move = (e) => { const r = e.currentTarget.getBoundingClientRect(); px.set((e.clientX - r.left) / r.width); py.set((e.clientY - r.top) / r.height) }
   const leave = () => { px.set(0.5); py.set(0.5) }
 

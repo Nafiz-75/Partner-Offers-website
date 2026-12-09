@@ -13,9 +13,10 @@ export default function PartnerCard({ partner, cat, index = 0 }) {
   const sx = useSpring(px, { stiffness: 150, damping: 20 }), sy = useSpring(py, { stiffness: 150, damping: 20 })
   const rotateY = useTransform(sx, [0, 1], [-8, 8]), rotateX = useTransform(sy, [0, 1], [7, -7])
   const gx = useTransform(sx, (v) => v * 100), gy = useTransform(sy, (v) => v * 100)
-  const glare = useMotionTemplate`radial-gradient(380px circle at ${gx}% ${gy}%, rgba(190, 255, 235, .28), transparent 65%)`
+  const glare = useMotionTemplate`radial-gradient(380px circle at ${gx}% ${gy}%, rgba(255,236,170, .28), transparent 65%)`
   const move = (e) => { const r = ref.current.getBoundingClientRect(); px.set((e.clientX - r.left) / r.width); py.set((e.clientY - r.top) / r.height) }
   const leave = () => { px.set(0.5); py.set(0.5) }
+  const deal = /(\d+%)/.exec(partner.teaser)?.[1]
   const badge = partner.isNew ? 'New' : partner.retained ? 'Retained' : partner.nameNote ? 'Renamed' : null
 
   return (
@@ -29,11 +30,11 @@ export default function PartnerCard({ partner, cat, index = 0 }) {
         <TransitionLink to={`/c/${cat.slug}/${partner.slug}`} label={partner.name} data-cursor="View offers" className="pcard-link">
           <div className="pcard-media"><Photo slug={photoFor(cat.slug, index)} sizes="(max-width: 700px) 90vw, 30vw" alt="" /></div>
           <div className="pcard-top">
-            <LogoTile partner={partner} cat={cat} size="md" />
-            {badge && <span className="badge">{badge}</span>}
+            <LogoTile partner={partner} cat={cat} size="lg" />
+            {deal && <span className="deal"><b>{deal}</b><i>OFF</i></span>}
           </div>
           <div className="pcard-body">
-            <span className="pcard-idx">{String(index + 1).padStart(2, '0')}</span>
+            <span className="pcard-idx">{String(index + 1).padStart(2, '0')}{badge && <em className="badge">{badge}</em>}</span>
             <h3>{partner.name}</h3>
             <p className="pcard-offer">{partner.teaser}</p>
             <span className="pcard-cta">View offers <i aria-hidden="true">→</i></span>

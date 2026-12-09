@@ -5,7 +5,7 @@ import SplitText from '../components/SplitText'
 import Photo from '../components/Photo'
 import PartnerCard from '../components/PartnerCard'
 import TransitionLink from '../components/TransitionLink'
-import Marquee from '../components/Marquee'
+import NextCard from '../components/NextCard'
 import Reveal from '../components/Reveal'
 import NotFound from './NotFound'
 import { categories, bySlug, partnersOf, countLabel } from '../data/partners'
@@ -47,11 +47,7 @@ export default function CategoryPage() {
         </Container>
       </section>
 
-      <TransitionLink to={`/c/${next.slug}`} label={next.name} className="next-cat" data-cursor="Next">
-        <Marquee speed={30} className="next-marquee">
-          {[0, 1, 2, 3].map((k) => <span key={k}>Next, {next.name}<b aria-hidden="true">→</b></span>)}
-        </Marquee>
-      </TransitionLink>
+      <NextCard to={`/c/${next.slug}`} label={next.name} eyebrow={`Next world · ${next.n} / 06`} title={next.name} photo={photoFor(next.slug, 0)} />
     </main>
   )
 }
