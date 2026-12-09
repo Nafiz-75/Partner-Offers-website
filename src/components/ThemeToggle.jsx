@@ -1,14 +1,14 @@
 import { useState } from 'react'
 import { reduced } from '../lib/scroll'
 
-const get = () => document.documentElement.dataset.theme || 'dark'
+const get = () => document.documentElement.dataset.theme || 'light'
 
 // Sun / moon switch. Where the browser supports it, the new theme spreads out
 // from the button like ink instead of snapping.
 export default function ThemeToggle() {
   const [theme, setTheme] = useState(get)
   const flip = (e) => {
-    const next = get() === 'dark' ? 'light' : 'dark'
+    const next = get() === 'light' ? 'dark' : 'light'
     const apply = () => {
       document.documentElement.dataset.theme = next
       try { localStorage.setItem('po-theme', next) } catch {}

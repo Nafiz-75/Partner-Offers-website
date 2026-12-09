@@ -72,3 +72,9 @@ html { transition: background-color .4s; }
 [data-theme="light"] .deal { box-shadow: 0 10px 24px -10px rgba(12, 26, 23, .45); }
 [data-theme="light"] .pcard:hover, [data-theme="light"] .coupon:hover { box-shadow: 0 34px 70px -30px rgba(12, 43, 36, .75); }
 [data-theme="light"] .hero { background: var(--bg); }
+
+/* No warm halos in either mode: neutral shadows only */
+.hero::before, .orbit-gl::before { display: none; }
+.cta { animation: none; box-shadow: 0 16px 34px -16px rgba(0, 0, 0, .5); }
+.deal { box-shadow: 0 10px 24px -10px rgba(0, 0, 0, .5); }
+.pgrid .pcard:hover, .pcard:hover, .coupon:hover { box-shadow: 0 34px 70px -30px rgba(0, 0, 0, .7); }
